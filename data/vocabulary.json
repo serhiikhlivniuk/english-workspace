@@ -3343,5 +3343,165 @@
     "tags": [
       "detective"
     ]
+  },
+  {
+    "word": "stick (to)",
+    "pos": "verb",
+    "def": "to become fixed to something (stuck, stuck)",
+    "uk": "прилипати, приклеюватися",
+    "example": "It stuck to things, but you could easily pull it off again.",
+    "lesson": "lesson-17",
+    "tags": [
+      "happy accidents",
+      "my words"
+    ]
+  },
+  {
+    "word": "weak",
+    "pos": "adjective",
+    "def": "not strong",
+    "uk": "слабкий",
+    "example": "He made a very weak glue.",
+    "lesson": "lesson-17",
+    "tags": [
+      "happy accidents",
+      "my words"
+    ]
+  },
+  {
+    "word": "fabric",
+    "pos": "noun",
+    "def": "material for clothes, made of cotton, wool etc.",
+    "uk": "тканина",
+    "example": "Two strips of fabric, one with hooks and one with loops.",
+    "lesson": "lesson-17",
+    "tags": [
+      "happy accidents",
+      "my words"
+    ]
+  },
+  {
+    "word": "seed",
+    "pos": "noun",
+    "def": "the small hard part of a plant from which a new plant grows",
+    "uk": "насінина",
+    "example": "Burrs are small seed balls from a plant.",
+    "lesson": "lesson-17",
+    "tags": [
+      "happy accidents",
+      "my words"
+    ]
+  },
+  {
+    "word": "fur",
+    "pos": "noun",
+    "def": "the thick soft hair of an animal",
+    "uk": "хутро, шерсть (тварини)",
+    "example": "The dog's fur was covered in burrs.",
+    "lesson": "lesson-17",
+    "tags": [
+      "happy accidents",
+      "my words"
+    ]
+  },
+  {
+    "word": "equipment",
+    "pos": "noun",
+    "def": "the tools and machines you need for a job (uncountable)",
+    "uk": "обладнання",
+    "example": "He was working on radar equipment.",
+    "lesson": "lesson-17",
+    "tags": [
+      "happy accidents",
+      "my words"
+    ]
+  },
+  {
+    "word": "comeback",
+    "pos": "noun",
+    "def": "a return to success after a difficult time",
+    "uk": "повернення (камбек)",
+    "example": "It was one of the greatest comebacks in football.",
+    "lesson": "lesson-19",
+    "tags": [
+      "comeback"
+    ]
+  },
+  {
+    "word": "injury",
+    "pos": "noun",
+    "def": "damage to the body, e.g. in sport",
+    "uk": "травма",
+    "example": "My brother hasn't been training since his injury.",
+    "lesson": "lesson-19",
+    "tags": [
+      "comeback"
+    ]
+  },
+  {
+    "word": "recover (from)",
+    "pos": "verb",
+    "def": "to become healthy again",
+    "uk": "одужувати (після)",
+    "example": "It took him months to recover from the injury.",
+    "lesson": "lesson-19",
+    "tags": [
+      "comeback"
+    ]
+  },
+  {
+    "word": "collapse",
+    "pos": "verb / noun",
+    "def": "to suddenly fall down because you are ill",
+    "uk": "знепритомніти й упасти; раптове падіння",
+    "example": "Eriksen collapsed during the match.",
+    "lesson": "lesson-19",
+    "tags": [
+      "comeback"
+    ]
+  },
+  {
+    "word": "give up",
+    "pos": "phrasal verb",
+    "def": "to stop trying",
+    "uk": "здаватися",
+    "example": "Eriksen didn't give up.",
+    "lesson": "lesson-19",
+    "tags": [
+      "comeback"
+    ]
+  },
+  {
+    "word": "lately",
+    "pos": "adverb",
+    "def": "recently, in the last few days or weeks",
+    "uk": "останнім часом",
+    "example": "What have you been doing lately?",
+    "lesson": "lesson-19",
+    "tags": [
+      "comeback"
+    ]
+  },
+  {
+    "word": "teammate",
+    "pos": "noun",
+    "def": "a person in the same team as you",
+    "uk": "товариш по команді",
+    "example": "His teammates stood in a circle around him.",
+    "lesson": "lesson-19",
+    "tags": [
+      "comeback"
+    ]
+  },
+  {
+    "word": "clap",
+    "pos": "verb",
+    "def": "to hit your hands together to show you like something",
+    "uk": "аплодувати, плескати",
+    "example": "The whole stadium stood up and clapped.",
+    "lesson": "lesson-19",
+    "tags": [
+      "comeback"
+    ]
   }
 ]

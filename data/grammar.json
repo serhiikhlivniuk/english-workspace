@@ -3390,7 +3390,8 @@
     "uk": "Коли досвід, а коли конкретний момент у минулому",
     "summary": "No time → Present Perfect. A finished time (yesterday, last summer, in 2020, when I was ten) → Past Simple.",
     "lessons": [
-      "lesson-05"
+      "lesson-05",
+      "lesson-19"
     ],
     "rules": [
       {
@@ -3774,7 +3775,8 @@
     "level": "A2+ → B1",
     "summary": "Two questions choose the tense: WHEN is it (now, in general, in the past, in your life)? And is it a finished event or something in progress?",
     "lessons": [
-      "lesson-06"
+      "lesson-06",
+      "lesson-19"
     ],
     "rules": [
       {
@@ -4011,6 +4013,158 @@
     ]
   },
   {
+    "id": "present-perfect-continuous",
+    "group": "Tenses",
+    "title": "Present Perfect Continuous",
+    "uk": "Тривалість дії до теперішнього моменту",
+    "level": "B1",
+    "summary": "have / has been + V-ing — how long an activity has been going on (until now, or it has just stopped). With for and since.",
+    "lessons": [
+      "lesson-19"
+    ],
+    "rules": [
+      {
+        "name": "Form",
+        "form": "have / has + been + V-ing",
+        "when": "Positive, negative (haven't been) and questions (Have you been…?).",
+        "examples": [
+          {
+            "en": "I've been training for two weeks.",
+            "uk": "Я тренуюся вже два тижні."
+          },
+          {
+            "en": "How long have you been waiting?",
+            "uk": "Скільки ти вже чекаєш?"
+          }
+        ]
+      },
+      {
+        "name": "for and since",
+        "form": "for + a period · since + a starting point",
+        "when": "for two weeks, for ages · since Monday, since 2022, since I was ten",
+        "examples": [
+          {
+            "en": "She's been living in Kyiv since 2022.",
+            "uk": "Вона живе в Києві з 2022 року."
+          }
+        ]
+      },
+      {
+        "name": "PP or PPC?",
+        "form": "how many → have scored · how long → have been playing",
+        "when": "Present Perfect = result, number; Continuous = activity, duration. State verbs (know, like, want) stay in the Present Perfect.",
+        "examples": [
+          {
+            "en": "I've scored three goals. / I've been playing since 3 o'clock.",
+            "uk": "Я забив три голи. / Я граю з третьої години."
+          },
+          {
+            "en": "I've known him for years.",
+            "uk": "Я знаю його багато років."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I am learning English for six years.",
+        "right": "I've been learning English for six years.",
+        "note": "for/since until now → perfect"
+      },
+      {
+        "wrong": "since two weeks",
+        "right": "for two weeks",
+        "note": "a period → for"
+      },
+      {
+        "wrong": "I've been knowing him…",
+        "right": "I've known him…",
+        "note": "state verb"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "I've been learning English ___ six years.",
+        "options": [
+          "for",
+          "since",
+          "from"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "She ___ since 9 o'clock.",
+        "options": [
+          "has been waiting",
+          "is waiting",
+          "waited"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "I ___ three goals this season.",
+        "options": [
+          "have scored",
+          "have been scoring",
+          "am scoring"
+        ],
+        "answer": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "I've been learning English ___ six years.",
+        "options": [
+          "for",
+          "since",
+          "from"
+        ],
+        "answer": 0,
+        "why": "A period → for."
+      },
+      {
+        "q": "She ___ since 9 o'clock.",
+        "options": [
+          "has been waiting",
+          "is waiting",
+          "waited"
+        ],
+        "answer": 0,
+        "why": "since + still going → Present Perfect Continuous."
+      },
+      {
+        "q": "I ___ three goals this season.",
+        "options": [
+          "have scored",
+          "have been scoring",
+          "am scoring"
+        ],
+        "answer": 0,
+        "why": "How many → Present Perfect."
+      },
+      {
+        "q": "I ___ Maks for five years.",
+        "options": [
+          "have known",
+          "have been knowing",
+          "know"
+        ],
+        "answer": 0,
+        "why": "know is a state verb → no -ing."
+      },
+      {
+        "q": "How long ___ here?",
+        "options": [
+          "have you been living",
+          "are you living",
+          "do you live"
+        ],
+        "answer": 0,
+        "why": "How long + until now → Present Perfect Continuous."
+      }
+    ]
+  },
+  {
     "id": "comparatives-superlatives",
     "group": "Adjectives",
     "title": "Comparatives and superlatives",
@@ -4018,7 +4172,8 @@
     "level": "A2+ → B1",
     "summary": "Compare two things with -er / more … than. Pick the top one of a group with the -est / the most.",
     "lessons": [
-      "lesson-06"
+      "lesson-06",
+      "lesson-19"
     ],
     "rules": [
       {
@@ -5351,7 +5506,8 @@
     "summary": "a / an = one of many (by sound: an honest, a university). the = we both know which one. No article = in general, sports, most countries and cities.",
     "lessons": [
       "lesson-10",
-      "lesson-18"
+      "lesson-18",
+      "lesson-19"
     ],
     "rules": [
       {
@@ -5725,7 +5881,8 @@
     "level": "B1",
     "summary": "be + V3. Use it when the action or the thing is important, not who did it. Add by only when the doer matters.",
     "lessons": [
-      "lesson-12"
+      "lesson-12",
+      "lesson-19"
     ],
     "rules": [
       {
@@ -5952,7 +6109,8 @@
     "summary": "Join two sentences: who — people, which — things, that — both, where — places, whose — «чий». Don't repeat he / it / here.",
     "lessons": [
       "lesson-12",
-      "lesson-13"
+      "lesson-13",
+      "lesson-19"
     ],
     "rules": [
       {
@@ -6446,7 +6604,8 @@
     "level": "A2+ → B1",
     "summary": "Countable: a coconut, two coconuts. Uncountable: water, food, advice, information — no a, no -s. some in positive sentences, any in questions and negatives; many + countable, much + uncountable.",
     "lessons": [
-      "lesson-15"
+      "lesson-15",
+      "lesson-19"
     ],
     "rules": [
       {
@@ -6616,7 +6775,8 @@
     "summary": "Zero: If + Present, Present (facts). First: If + Present, will (real future). Second: If + Past, would (imaginary now).",
     "lessons": [
       "lesson-16",
-      "lesson-18"
+      "lesson-18",
+      "lesson-19"
     ],
     "rules": [
       {
@@ -6788,7 +6948,8 @@
     "summary": "If + had + V3, would have + V3 — an imaginary past: it didn't happen. For regrets and lucky accidents.",
     "lessons": [
       "lesson-17",
-      "lesson-18"
+      "lesson-18",
+      "lesson-19"
     ],
     "rules": [
       {

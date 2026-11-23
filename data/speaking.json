@@ -1,5 +1,43 @@
 [
   {
+    "id": "sp-19",
+    "lesson": "lesson-19",
+    "title": "Catch-up talk",
+    "minutes": 12,
+    "level": "A2+ → B1",
+    "goal": "Talk about what you've been doing lately and how long; use the Present Perfect Continuous with for and since.",
+    "grammar": [
+      "present-perfect-continuous",
+      "five-tenses"
+    ],
+    "warmup": [
+      "What have you been doing for the last two weeks?",
+      "How long have you been learning English?",
+      "What series have you been watching lately?"
+    ],
+    "main": {
+      "task": "Spin the wheel, talk for one minute, then ask the teacher the same question.",
+      "howto": "I've been …-ing for / since … · Lately I've been… · To be honest…",
+      "prompts": [
+        "What's something you've been trying to learn?",
+        "Describe a comeback you remember.",
+        "What would you do if you were injured for three months?"
+      ]
+    },
+    "phrases": [
+      "I've been …-ing for…",
+      "since…",
+      "Lately…",
+      "To be honest…",
+      "I haven't … for ages."
+    ],
+    "followup": [
+      "What helped Eriksen come back?",
+      "Who is the most determined person you know?"
+    ],
+    "teacher": "After the break — note which review topics he got wrong in the quiz and come back to them. Push for 'I've been …-ing for/since' in the wheel answers."
+  },
+  {
     "id": "sp-18",
     "lesson": "lesson-18",
     "title": "Mystery talk",

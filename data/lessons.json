@@ -344,5 +344,27 @@
       "Speaking wheel: mystery talk"
     ],
     "vocabCount": 10
+  },
+  {
+    "id": "lesson-19",
+    "number": 19,
+    "title": "The Comeback",
+    "titleUk": "Велике повторення; Present Perfect Continuous",
+    "date": "2026-11-23",
+    "time": "17:30",
+    "level": "A2+ → B1",
+    "duration": "60 min",
+    "file": "lessons/lesson-19.html",
+    "summary": "Back after a two-week break: a 20-question quiz on everything since September, find the mistake, words from lessons 8–18, a tenses story and a mixed bag. Then the Present Perfect Continuous with for and since, Present Perfect or Continuous, the true story of Christian Eriksen's comeback and a speaking wheel.",
+    "topics": [
+      "Big review quiz: lessons 3–18",
+      "Find the mistake · old words",
+      "Tenses story · mixed bag",
+      "Present Perfect Continuous: for / since",
+      "Present Perfect vs Continuous",
+      "Reading: Christian Eriksen's comeback",
+      "Speaking wheel: catch-up talk"
+    ],
+    "vocabCount": 8
   }
 ]
