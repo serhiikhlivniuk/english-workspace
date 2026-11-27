@@ -6312,7 +6312,8 @@
     "level": "B1",
     "summary": "if + Present Simple, will + verb — a real possibility and its result. Never will after if. unless = if not; when = it will surely happen.",
     "lessons": [
-      "lesson-14"
+      "lesson-14",
+      "lesson-20"
     ],
     "rules": [
       {
@@ -6776,7 +6777,8 @@
     "lessons": [
       "lesson-16",
       "lesson-18",
-      "lesson-19"
+      "lesson-19",
+      "lesson-20"
     ],
     "rules": [
       {
@@ -6949,7 +6951,8 @@
     "lessons": [
       "lesson-17",
       "lesson-18",
-      "lesson-19"
+      "lesson-19",
+      "lesson-20"
     ],
     "rules": [
       {
@@ -7101,6 +7104,186 @@
         ],
         "answer": 1,
         "why": "V3: gone."
+      }
+    ]
+  },
+  {
+    "id": "conditionals-exceptions",
+    "group": "Sentences",
+    "title": "Conditionals: exceptions",
+    "uk": "Умовні речення: винятки, unless, as long as, in case",
+    "level": "B1",
+    "summary": "Words that work like if (unless, as long as, in case, when) and the 'allowed exceptions': will after if for requests, imperatives, might/can, if + Present Perfect, mixed conditionals.",
+    "lessons": [
+      "lesson-20"
+    ],
+    "rules": [
+      {
+        "name": "unless",
+        "form": "unless = if … not",
+        "when": "No second 'not' after unless.",
+        "examples": [
+          {
+            "en": "You can't play unless you have boots.",
+            "uk": "Ти не можеш грати, якщо в тебе немає бутс."
+          }
+        ]
+      },
+      {
+        "name": "as long as · in case",
+        "form": "as long as = only if · in case = because it might happen",
+        "when": "in case = a precaution you take now.",
+        "examples": [
+          {
+            "en": "You can play as long as you wear shin pads.",
+            "uk": "Можеш грати, за умови що вдягнеш щитки."
+          },
+          {
+            "en": "Take a jacket in case it gets cold.",
+            "uk": "Візьми куртку на випадок, якщо похолодає."
+          }
+        ]
+      },
+      {
+        "name": "when vs if",
+        "form": "when = sure · if = maybe",
+        "when": "No will after when either.",
+        "examples": [
+          {
+            "en": "I'll call you when I get home.",
+            "uk": "Я подзвоню, коли прийду додому."
+          }
+        ]
+      },
+      {
+        "name": "Allowed exceptions",
+        "form": "If you'll… (request) · If…, tell him! · If…, we might… · If you've finished…",
+        "when": "Polite requests, instructions, possibility, finished actions.",
+        "examples": [
+          {
+            "en": "If you'll wait a moment, I'll get the coach.",
+            "uk": "Якщо ви хвилинку почекаєте, я покличу тренера."
+          }
+        ]
+      },
+      {
+        "name": "Mixed conditionals",
+        "form": "If + had V3, would + V (past → now)",
+        "when": "A past action with a result now.",
+        "examples": [
+          {
+            "en": "If I had slept, I wouldn't be tired now.",
+            "uk": "Якби я виспався, я б зараз не був втомлений."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Unless you don't hurry…",
+        "right": "Unless you hurry…",
+        "note": "unless already means 'not'"
+      },
+      {
+        "wrong": "…in case it will rain",
+        "right": "…in case it rains",
+        "note": "no will"
+      },
+      {
+        "wrong": "When I'll be 18…",
+        "right": "When I'm 18…",
+        "note": "no will after when"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "You can't play ___ you have boots.",
+        "options": [
+          "unless",
+          "if",
+          "in case"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Take a jacket ___ it gets cold.",
+        "options": [
+          "in case",
+          "unless",
+          "as long as"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "You can borrow it ___ you give it back tomorrow.",
+        "options": [
+          "as long as",
+          "unless",
+          "in case"
+        ],
+        "answer": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "You can't play ___ you have boots.",
+        "options": [
+          "unless",
+          "if",
+          "in case"
+        ],
+        "answer": 0,
+        "why": "unless = if not."
+      },
+      {
+        "q": "Take a jacket ___ it gets cold.",
+        "options": [
+          "in case",
+          "unless",
+          "as long as"
+        ],
+        "answer": 0,
+        "why": "A precaution → in case."
+      },
+      {
+        "q": "You can borrow it ___ you give it back tomorrow.",
+        "options": [
+          "as long as",
+          "unless",
+          "in case"
+        ],
+        "answer": 0,
+        "why": "only if → as long as."
+      },
+      {
+        "q": "I'll call you ___ I get home.",
+        "options": [
+          "when",
+          "if",
+          "unless"
+        ],
+        "answer": 0,
+        "why": "Sure to happen → when."
+      },
+      {
+        "q": "Take an umbrella in case it ___.",
+        "options": [
+          "rains",
+          "will rain",
+          "would rain"
+        ],
+        "answer": 0,
+        "why": "No will after in case."
+      },
+      {
+        "q": "___ you hurry, you'll be late.",
+        "options": [
+          "Unless",
+          "If",
+          "In case"
+        ],
+        "answer": 0,
+        "why": "Unless you hurry = if you don't hurry."
       }
     ]
   }

@@ -1,5 +1,44 @@
 [
   {
+    "id": "sp-20",
+    "lesson": "lesson-20",
+    "title": "Rules talk",
+    "minutes": 12,
+    "level": "A2+ → B1",
+    "goal": "Talk about rules in sport, school and at home; use unless, as long as, in case and conditionals.",
+    "grammar": [
+      "conditionals-exceptions",
+      "conditionals-012",
+      "third-conditional"
+    ],
+    "warmup": [
+      "Which football rule would you change?",
+      "What's the strangest rule at your school?",
+      "What do you always take with you in case something goes wrong?"
+    ],
+    "main": {
+      "task": "Spin the wheel, talk for one minute, then ask the teacher the same question.",
+      "howto": "It's OK as long as… · Unless… · Just in case… · If I were the referee, I'd…",
+      "prompts": [
+        "What would happen if there were no referees?",
+        "Is VAR good or bad for football?",
+        "If you had been the referee in 1966, what would you have done?"
+      ]
+    },
+    "phrases": [
+      "as long as…",
+      "unless…",
+      "just in case",
+      "If I were the referee, I'd…",
+      "That's not fair!"
+    ],
+    "followup": [
+      "Tell me the story of the yellow and red cards.",
+      "Explain the rules of a game you know."
+    ],
+    "teacher": "Listen for 'unless … not' and 'in case … will' — correct gently. Ask him to explain the rules of a real game using unless and as long as."
+  },
+  {
     "id": "sp-19",
     "lesson": "lesson-19",
     "title": "Catch-up talk",

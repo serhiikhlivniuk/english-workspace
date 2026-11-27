@@ -3503,5 +3503,93 @@
     "tags": [
       "comeback"
     ]
+  },
+  {
+    "word": "referee",
+    "pos": "noun",
+    "def": "the person who controls a match and makes sure players follow the rules",
+    "uk": "суддя (у спорті)",
+    "example": "The German referee sent off the Argentine captain.",
+    "lesson": "lesson-20",
+    "tags": [
+      "rules"
+    ]
+  },
+  {
+    "word": "warn",
+    "pos": "verb",
+    "def": "to tell someone that they must be careful or stop doing something",
+    "uk": "попереджати",
+    "example": "If a referee wanted to warn a player, he simply told him.",
+    "lesson": "lesson-20",
+    "tags": [
+      "rules"
+    ]
+  },
+  {
+    "word": "send off",
+    "pos": "phrasal verb",
+    "def": "to make a player leave the pitch because of a bad foul",
+    "uk": "вилучити з поля",
+    "example": "He was sent off in the quarter-final.",
+    "lesson": "lesson-20",
+    "tags": [
+      "rules"
+    ]
+  },
+  {
+    "word": "refuse",
+    "pos": "verb",
+    "def": "to say that you will not do something",
+    "uk": "відмовлятися",
+    "example": "Rattín refused to leave the pitch.",
+    "lesson": "lesson-20",
+    "tags": [
+      "rules"
+    ]
+  },
+  {
+    "word": "chaos",
+    "pos": "noun",
+    "def": "a situation where everything is confused and out of control",
+    "uk": "хаос",
+    "example": "This caused chaos at the 1966 World Cup.",
+    "lesson": "lesson-20",
+    "tags": [
+      "rules"
+    ]
+  },
+  {
+    "word": "be in charge of",
+    "pos": "phrase",
+    "def": "to be responsible for something or someone",
+    "uk": "відповідати за, керувати",
+    "example": "He was in charge of all the referees.",
+    "lesson": "lesson-20",
+    "tags": [
+      "rules"
+    ]
+  },
+  {
+    "word": "whistle",
+    "pos": "noun",
+    "def": "a small thing you blow into to make a high sound",
+    "uk": "свисток",
+    "example": "Referees carry a second whistle in case the first one breaks.",
+    "lesson": "lesson-20",
+    "tags": [
+      "rules"
+    ]
+  },
+  {
+    "word": "fair play",
+    "pos": "noun",
+    "def": "playing honestly and following the rules",
+    "uk": "чесна гра",
+    "example": "Is fair play important in football?",
+    "lesson": "lesson-20",
+    "tags": [
+      "rules"
+    ]
   }
 ]

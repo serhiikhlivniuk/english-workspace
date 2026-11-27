@@ -366,5 +366,28 @@
       "Speaking wheel: catch-up talk"
     ],
     "vocabCount": 8
+  },
+  {
+    "id": "lesson-20",
+    "number": 20,
+    "title": "Rules of the Game",
+    "titleUk": "Умовні речення: повторення і винятки (unless, as long as, in case)",
+    "date": "2026-11-27",
+    "time": "17:00",
+    "level": "A2+ → B1",
+    "duration": "60 min",
+    "file": "lessons/lesson-20.html",
+    "summary": "A quick quiz and warm-ups on all four conditionals, words from Lesson 19, then the exceptions: unless, as long as, in case, when vs if, will after if for requests, imperatives and might, plus mixed conditionals as a bonus. The true story of how a traffic light gave football yellow and red cards, an escape room with four locks, and a speaking wheel about rules.",
+    "topics": [
+      "Warm-ups: conditionals 0–3",
+      "unless · as long as · in case",
+      "when vs if · will after if",
+      "Rule breaker or rule keeper?",
+      "Bonus: mixed conditionals",
+      "Reading: yellow and red cards",
+      "Escape room: the locker room",
+      "Speaking wheel: rules"
+    ],
+    "vocabCount": 8
   }
 ]

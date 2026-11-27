@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="en" data-base="../">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="English lesson 20 - Rules of the Game: review of all four conditionals, unless, as long as, in case, when vs if and other exceptions, the story of yellow and red cards and an escape room (A2+ to B1).">
+<style>html{color-scheme:light dark}img{max-width:100%}[hidden]{display:none !important}</style>
+<title>Rules of the Game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --paper:#F4F5F1; --surface:#FFFFFF; --surface-2:#EBEEE7;
+    --ink:#17233D; --ink-soft:#5B6479; --line:#D9DDD5;
+    --accent:#AD6A16; --accent-ink:#8A5310; --accent-soft:#F7E9D3;
+    --ok:#2C7A57; --ok-soft:#DEEDE4;
+    --bad:#AE372D; --bad-soft:#F7DFDB;
+    --shadow:0 1px 2px rgba(23,35,61,.06), 0 8px 24px -16px rgba(23,35,61,.28);
+    --display:"Fraunces", Georgia, "Times New Roman", serif;
+    --body:"Karla", "Helvetica Neue", Arial, sans-serif;
+    --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#141A26; --surface:#1B2231; --surface-2:#232B3C;
+      --ink:#E9EBE5; --ink-soft:#9BA4B6; --line:#313B4E;
+      --accent:#E3A052; --accent-ink:#F0BB79; --accent-soft:#3A2D1B;
+      --ok:#74C79C; --ok-soft:#1D3A2B;
+      --bad:#E68678; --bad-soft:#3C221E;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.9);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#141A26; --surface:#1B2231; --surface-2:#232B3C;
+    --ink:#E9EBE5; --ink-soft:#9BA4B6; --line:#313B4E;
+    --accent:#E3A052; --accent-ink:#F0BB79; --accent-soft:#3A2D1B;
+    --ok:#74C79C; --ok-soft:#1D3A2B;
+    --bad:#E68678; --bad-soft:#3C221E;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.9);
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--body); font-size:16px; line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding-inline:20px; padding-block:0 64px}
+
+  header.top{border-bottom:1px solid var(--line); background:var(--paper); position:sticky; top:0; z-index:20}
+  .top-inner{max-width:900px; margin:0 auto; padding-inline:20px; padding-block:20px 0}
+  .eyebrow{font-family:var(--mono); font-size:11.5px; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin:0 0 6px}
+  h1{font-family:var(--display); font-weight:600; font-size:clamp(28px,5.4vw,40px); line-height:1.08; margin:0 0 8px; text-wrap:balance; letter-spacing:-.015em}
+  .meta{display:flex; flex-wrap:wrap; gap:6px 14px; margin:0 0 16px; font-family:var(--mono); font-size:12px; color:var(--ink-soft)}
+  .meta span::before{content:"· "; color:var(--line)}
+  .meta span:first-child::before{content:""}
+  .tabs{display:flex; gap:2px; flex-wrap:wrap}
+  .tab{appearance:none; border:1px solid var(--line); border-bottom:none; background:transparent; font-family:var(--body); font-weight:700; font-size:14px; color:var(--ink-soft); padding:9px 16px; border-radius:8px 8px 0 0; cursor:pointer; margin-bottom:-1px}
+  .tab[aria-selected="true"]{background:var(--surface); color:var(--ink); border-color:var(--line)}
+  .tab:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible, summary:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+
+  h2{font-family:var(--display); font-weight:600; font-size:22px; line-height:1.2; margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance}
+  h3{font-family:var(--body); font-weight:700; font-size:15px; margin:20px 0 6px}
+  p{margin:0 0 12px}
+  .lead{color:var(--ink-soft)}
+  .label{font-family:var(--mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft)}
+  section.view[hidden]{display:none}
+  .intro{padding-block:28px 8px; border-bottom:1px solid var(--line); margin-bottom:8px}
+
+  .blockhead{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:34px 0 0; padding:14px 18px; background:var(--ink); color:var(--paper); border-radius:10px}
+  .blockhead h2{color:var(--paper); margin:0}
+  .blockhead .label{color:var(--paper); opacity:.7}
+
+  .stage{display:grid; grid-template-columns:96px 1fr; gap:0 24px; padding-block:24px; border-bottom:1px solid var(--line)}
+  .clock{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); padding-top:4px}
+  .clock b{display:block; font-size:15px; font-weight:600; color:var(--accent); letter-spacing:-.02em}
+  .stage-num{font-family:var(--mono); font-size:11px; letter-spacing:.12em; color:var(--ink-soft); display:block; margin-bottom:2px}
+  ul,ol{margin:0 0 12px; padding-left:20px}
+  li{margin-bottom:5px}
+  li::marker{color:var(--ink-soft)}
+  .q{color:var(--accent-ink); font-style:italic}
+  .note{background:var(--surface-2); border-left:3px solid var(--accent); padding:12px 14px; margin:14px 0; font-size:14.5px; border-radius:0 6px 6px 0}
+  .note .label{display:block; margin-bottom:4px}
+  table{width:100%; border-collapse:collapse; font-size:14.5px; margin:8px 0 14px}
+  th,td{text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); font-weight:500}
+  .tbl-scroll{overflow-x:auto}
+  .aims{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:20px 0}
+  .aims ul{margin-bottom:0}
+
+  .progress-bar{position:sticky; top:0; z-index:10; background:var(--paper); padding-block:14px 10px; border-bottom:1px solid var(--line); margin-bottom:4px; display:flex; align-items:center; gap:12px; flex-wrap:wrap}
+  .track{flex:1 1 160px; height:6px; background:var(--surface-2); border-radius:99px; overflow:hidden}
+  .fill{height:100%; width:0%; background:var(--accent); transition:width .35s ease}
+  .score{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); white-space:nowrap}
+  .ex{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin:18px 0; box-shadow:var(--shadow)}
+  .ex.extra{border-style:dashed; border-color:var(--accent); box-shadow:none}
+  .ex-head{display:flex; align-items:baseline; gap:10px; margin-bottom:10px; flex-wrap:wrap}
+  .pill{font-family:var(--mono); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; background:var(--accent-soft); color:var(--accent-ink); border-radius:99px; padding:3px 9px; font-weight:600}
+  .task{font-size:14.5px; color:var(--ink-soft); margin-bottom:14px}
+  .sort-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:8px}
+  .sort-row{display:flex; align-items:center; gap:8px; background:var(--surface-2); border-radius:8px; padding:6px 8px 6px 12px}
+  .sort-row span{flex:1; font-size:14.5px}
+  .def-list{display:grid; gap:8px}
+  .def-row{display:flex; align-items:center; gap:10px; background:var(--surface-2); border-radius:8px; padding:8px 10px 8px 13px; flex-wrap:wrap}
+  .def-row span{flex:1 1 220px; font-size:14.5px}
+  select, input[type="text"], textarea{font-family:var(--body); font-size:15px; color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:6px 8px}
+  select{font-family:var(--mono); font-size:13px; padding:5px 6px; max-width:100%}
+  input[type="text"]{width:9.5em; background:transparent; border:none; border-bottom:2px solid var(--line); border-radius:0; padding:2px 4px}
+  input[type="text"].wide{width:13em}
+  textarea{width:100%; min-height:120px; line-height:1.6; resize:vertical}
+  .gap-list{list-style:none; padding:0; counter-reset:g}
+  .gap-list li{counter-increment:g; display:flex; gap:10px; align-items:baseline; padding:7px 0; border-bottom:1px dashed var(--line); flex-wrap:wrap}
+  .gap-list li:last-child{border-bottom:none}
+  .gap-list li::before{content:counter(g); font-family:var(--mono); font-size:12px; color:var(--ink-soft); min-width:1.2em}
+  .sentence{flex:1 1 240px}
+  .cue{font-family:var(--mono); font-size:12.5px; color:var(--accent-ink)}
+  .ok{border-color:var(--ok) !important; background:var(--ok-soft) !important}
+  .bad{border-color:var(--bad) !important; background:var(--bad-soft) !important}
+  input.ok, input.bad{background:transparent !important}
+  input.ok{border-bottom-color:var(--ok) !important; color:var(--ok)}
+  input.bad{border-bottom-color:var(--bad) !important; color:var(--bad)}
+  .choice{display:block; padding:8px 12px; border:1px solid var(--line); border-radius:8px; margin-bottom:6px; cursor:pointer; font-size:15px; background:var(--paper)}
+  .choice input{margin-right:8px; accent-color:var(--accent)}
+  .tf{display:flex; gap:8px; flex:0 0 auto}
+  .tf button{font-family:var(--mono); font-size:12px; letter-spacing:.06em; padding:5px 12px; border:1px solid var(--line); background:var(--paper); color:var(--ink-soft); border-radius:6px; cursor:pointer}
+  .tf button[aria-pressed="true"]{background:var(--accent-soft); border-color:var(--accent); color:var(--accent-ink); font-weight:600}
+  .btn{font-family:var(--body); font-weight:700; font-size:14px; cursor:pointer; background:var(--ink); color:var(--paper); border:1px solid var(--ink); border-radius:8px; padding:9px 18px}
+  .btn.ghost{background:transparent; color:var(--ink-soft); border-color:var(--line); font-weight:500}
+  .ex-foot{display:flex; gap:10px; align-items:center; margin-top:16px; flex-wrap:wrap}
+  .verdict{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft)}
+  .verdict.good{color:var(--ok)}
+  .verdict.poor{color:var(--bad)}
+
+  .reading{background:var(--surface-2); border-radius:10px; padding:18px 20px; margin-bottom:16px; font-size:16px; line-height:1.78}
+  .reading p{margin:0 0 10px}
+  .reading p:last-child{margin:0}
+  .reading .gloss{border-bottom:1px dotted var(--accent); cursor:help}
+
+  .videocard{display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap; background:var(--accent-soft); border:1px solid var(--accent); border-radius:12px; padding:18px 20px; margin:16px 0}
+  .videocard div{flex:1 1 240px}
+  .videocard h3{margin-top:0}
+  a{color:var(--accent-ink); text-decoration-thickness:1px; text-underline-offset:2px}
+  .playbtn{display:inline-block; font-family:var(--body); font-weight:700; font-size:14px; background:var(--ink); color:var(--paper); text-decoration:none; border-radius:8px; padding:10px 18px; white-space:nowrap}
+  .freq-scale{display:grid; grid-template-columns:repeat(auto-fit,minmax(88px,1fr)); gap:6px; margin:10px 0 14px}
+  .freq-scale div{background:var(--surface-2); border-radius:8px; padding:8px 10px; text-align:center}
+  .freq-scale b{display:block; font-size:14.5px}
+  .freq-scale small{font-family:var(--mono); font-size:11px; color:var(--ink-soft)}
+  .rule{border:1px dashed var(--accent); border-radius:10px; padding:14px 16px; margin:12px 0; background:var(--paper)}
+  .rule code, code{font-family:var(--mono); font-size:13.5px; background:var(--surface-2); padding:1px 5px; border-radius:4px}
+  details{border-top:1px solid var(--line); padding-top:12px; margin-top:14px}
+  summary{cursor:pointer; font-family:var(--mono); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft)}
+  details[open] summary{margin-bottom:10px; color:var(--accent)}
+  footer{margin-top:40px; padding-top:20px; border-top:1px solid var(--line); font-size:13.5px; color:var(--ink-soft)}
+
+  .tense{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin:18px 0; box-shadow:var(--shadow)}
+  .tense .form{font-family:var(--mono); font-size:14px; background:var(--surface-2); border-radius:8px; padding:12px 14px; margin:10px 0; line-height:1.9; overflow-x:auto}
+  .tense .form b{color:var(--accent-ink)}
+  .signals{display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 4px}
+  .signals span{font-family:var(--mono); font-size:12px; background:var(--accent-soft); color:var(--accent-ink); border-radius:99px; padding:4px 10px}
+  .vs{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0}
+  .vs div{background:var(--surface-2); border-radius:8px; padding:12px 14px; font-size:14.5px}
+  .wrong{color:var(--bad)}
+  .right{color:var(--ok)}
+  .irr{font-family:var(--mono); font-size:13px}
+
+  .wordbank{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; padding:12px 14px; background:var(--surface-2); border-radius:8px}
+  .wordbank span{font-family:var(--mono); font-size:12.5px; background:var(--paper); border:1px solid var(--line); border-radius:99px; padding:3px 10px}
+  .stem{font-weight:700; margin:16px 0 6px}
+  .daytag{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--paper); background:var(--accent); border-radius:99px; padding:3px 10px; font-weight:600}
+  .clockface{font-family:var(--mono); font-size:15px; font-weight:600; color:var(--accent-ink); background:var(--accent-soft); border-radius:6px; padding:3px 9px; margin-right:6px}
+  .fig{margin:16px 0}
+  .fig svg{display:block; margin:0 auto; max-width:100%; height:auto; color:var(--ink)}
+  figure{margin:16px 0}
+  figcaption{font-family:var(--mono); font-size:11px; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-soft); text-align:center; margin-top:8px; line-height:1.5}
+  .scene-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(178px,1fr)); gap:14px; margin:14px 0}
+  .scene{background:var(--surface-2); border-radius:10px; padding:12px; display:flex; flex-direction:column; gap:10px}
+  .scene svg{width:100%; height:auto; color:var(--ink)}
+  .scene .scene-num{font-family:var(--mono); font-size:11px; letter-spacing:.1em; color:var(--ink-soft)}
+  .scene .choice{margin-bottom:4px; font-size:14px; padding:6px 10px}
+  .icon-row{display:flex; align-items:center; gap:10px; flex:1 1 220px}
+  .icon-row svg{width:32px; height:32px; flex:0 0 auto; color:var(--ink)}
+  .board{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:14px 0}
+  .board figure{margin:0; background:var(--surface-2); border-radius:10px; padding:10px}
+  .board figcaption{margin-top:6px; text-transform:none; letter-spacing:0; font-family:var(--body); font-size:13px}
+  .board svg{color:var(--ink)}
+  @media (max-width:620px){
+    .stage{grid-template-columns:1fr; gap:8px}
+    .clock{display:flex; gap:10px; align-items:baseline; padding-top:0}
+    .clock b{display:inline}
+    .ex,.tense{padding:16px 15px}
+    .vs{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion: reduce){*{transition:none !important; animation:none !important}}
+  @media print{header.top{position:static} .progress-bar{display:none} .btn{display:none} section.view[hidden]{display:block !important} details{display:block} details summary{display:none}}
+</style>
+
+<style>
+  .gref{display:grid;gap:10px;margin:12px 0 16px}
+  .gbox{border:1px solid var(--line,#D9DDD5);border-radius:14px;background:var(--surface-2,#EBEEE7);overflow:hidden}
+  .gbox>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    padding:9px 14px;font-family:var(--body,system-ui,sans-serif);font-size:13.5px;font-weight:700;
+    color:var(--accent,#AD6A16)}
+  .gbox>summary::-webkit-details-marker{display:none}
+  .gbox>summary::before{content:"\1F4D8"}
+  .gbox>summary::after{content:"show the rule";margin-left:auto;font-weight:500;opacity:.7;font-size:12.5px}
+  .gbox[open]>summary::after{content:"hide"}
+  .gbox>summary:hover{background:rgba(0,0,0,.03)}
+  .gbox-body{padding:2px 16px 16px;font-size:14.5px}
+  .gbox-body .g-rule{border-left:3px solid var(--accent,#AD6A16);padding:2px 0 2px 14px;margin:0 0 14px}
+  .gbox-body h4{margin:0 0 4px;font-size:14px}
+  .gbox-body .g-form{display:inline-block;font-family:var(--mono,monospace);font-size:13px;font-weight:600;
+    background:var(--accent-soft,#F7E9D3);color:var(--accent-ink,#8A5310);padding:4px 10px;border-radius:8px;
+    margin:2px 0 6px;white-space:pre-wrap}
+  .gbox-body .g-when{margin:0 0 6px;opacity:.78}
+  .gbox-body .g-ex{margin:3px 0}
+  .gbox-body .g-bad{color:#AE372D;text-decoration:line-through}
+  .gbox-body .g-good{color:#2C7A57;font-weight:600}
+  .gbox-body .g-mis{display:grid;gap:2px;margin:0 0 8px;font-size:13.5px}
+  .gbox-body .g-more{display:inline-block;margin-top:6px;font-size:13px;font-weight:600}
+  @media print{.gbox{break-inside:avoid} .gbox>summary::after{display:none}}
+  input[type="text"].xwide{width:100%;max-width:28em}
+  .tiles{display:flex;flex-wrap:wrap;gap:8px;padding:12px;background:var(--surface-2);border-radius:10px;margin:0 0 14px}
+  .tile{font-family:var(--mono);font-size:13px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:grab;user-select:none;touch-action:manipulation;transition:opacity .2s}
+  .tile:hover{border-color:var(--accent)}
+  .tile.picked{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+  .tile.used{opacity:.28;text-decoration:line-through;cursor:default}
+  input.drop{width:12em;border-bottom-style:dashed !important}
+  input.drop.over{background:var(--accent-soft) !important;border-bottom-style:solid !important}
+  .dnd.picking input.drop:not([readonly]){cursor:copy;border-bottom-color:var(--accent)}
+  .ex-foot .btn{font-size:12.5px; font-weight:600; padding:5px 12px; border-radius:7px}
+  .ex-foot .btn.ghost{font-weight:500; color:var(--ink-soft); opacity:.85}
+  .ex-foot .btn.ghost:hover{opacity:1; border-color:var(--ink-soft)}
+  .gap-list .sentence{min-width:0}
+  .gap-list select{max-width:100%;min-width:0}
+  .pill.from{background:var(--surface-2);color:var(--ink-soft);margin-left:6px}
+  .ex-head .pill + .pill{margin-left:6px}
+  table.vb th{background:var(--accent-soft);color:var(--accent-ink);text-align:left;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:7px 10px}
+  table.vb td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.vb td:first-child{white-space:nowrap}
+  @media (max-width:620px){table.vb tr{display:grid;grid-template-columns:auto 1fr;border-bottom:1px solid var(--line)} table.vb td{border-bottom:0} table.vb td:last-child{grid-column:1/-1;padding-top:0;opacity:.85} table.vb th{display:block}}
+  input.own{margin-top:6px} input.own.ok{border-color:var(--ok);background:var(--ok-soft)} input.own.bad{border-color:var(--bad);background:var(--bad-soft)}
+  .own-mark{font-size:13px;color:var(--ink-soft)}
+  #facts{min-height:90px}
+  .wq{background:var(--surface-2);border-radius:12px;padding:16px 18px}
+  .wq-top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12.5px;color:var(--ink-soft)}
+  .wq-bar{height:6px;background:var(--line);border-radius:99px;margin:8px 0 14px;overflow:hidden}
+  .wq-bar i{display:block;height:100%;background:var(--accent);transition:width .3s}
+  .wq-q{font-size:19px;margin:0 0 14px;font-family:var(--display)}
+  .wq-gap{border-bottom:2px solid var(--accent);padding:0 4px}
+  .wq-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+  .wq-opt{font:inherit;font-size:15px;text-align:left;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+  .wq-opt:hover:not(:disabled){border-color:var(--accent)}
+  .wq-opt.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+  .wq-opt.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+  .wq-opt:disabled{cursor:default}
+  .wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;min-height:34px;flex-wrap:wrap}
+  .wq-end{text-align:center} .wq-score{font-family:var(--display);font-size:44px;font-weight:700;color:var(--accent)}
+  .wq-miss{text-align:left;display:inline-block;margin:6px 0 14px}
+  .players{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 16px}
+  .pcard{margin:0;background:var(--surface-2);border-radius:12px;overflow:hidden}
+  .pcard img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+  .pcard figcaption{padding:8px 10px;font-size:15px;display:flex;flex-direction:column;gap:2px}
+  .pcard .credit{font-size:11px;color:var(--ink-soft)} .pcard .credit a{color:inherit}
+  @media (max-width:620px){.players{grid-template-columns:repeat(3,1fr);gap:6px} .pcard figcaption{font-size:13px;padding:6px} .pcard .credit{font-size:9.5px}}
+  .mail-head{font-family:var(--mono);font-size:13px;background:var(--surface);padding:8px 12px;border-radius:8px}
+  .picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;margin:6px 0 8px}
+  .pick{display:flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer;font-size:15px}
+  .pick.on{border-color:var(--accent);background:var(--accent-soft);font-weight:600}
+  .pick input:disabled + *{opacity:.5}
+  .pick-count{font-family:var(--mono);font-size:13px;color:var(--ink-soft);margin:0 0 10px}
+  .review .rev-head{font-size:17px;border-bottom:1px solid var(--line);padding-bottom:8px}
+  .review .rev-head span{font-size:13.5px;color:var(--ink-soft)}
+  /* ---- Lessons 16–20: colour ---- */
+  :root{ --c-sci:#0E9F8E; --c-voc:#7C5CFF; --c-gram:#E8590C; --c-story:#2F6BEB; --c-talk:#D6336C; --c-extra:#8A8F98; }
+  .hero16{display:grid;grid-template-columns:200px 1fr;gap:0;padding:0;overflow:hidden;background:linear-gradient(135deg,#1b2a6b,#5b2a86 55%,#c2255c);color:#fff;border:0}
+  .hero16 .hero-img{background-size:cover;background-position:center;min-height:190px}
+  .hero16 .hero-text{padding:20px 22px}
+  .hero16 h2{color:#fff} .hero16 .lead{color:rgba(255,255,255,.92)} .hero16 .lead b{color:#FFD43B}
+  @media (max-width:620px){ .hero16{grid-template-columns:1fr} .hero16 .hero-img{min-height:150px} }
+  .ex.tone-sci{border-top:5px solid var(--c-sci)} .ex.tone-voc{border-top:5px solid var(--c-voc)} .ex.tone-gram{border-top:5px solid var(--c-gram)}
+  .ex.tone-story{border-top:5px solid var(--c-story)} .ex.tone-talk{border-top:5px solid var(--c-talk)} .ex.tone-extra{border-top:5px dashed var(--c-extra)}
+  .ex.tone-sci .ex-head .label{color:var(--c-sci)} .ex.tone-voc .ex-head .label{color:var(--c-voc)} .ex.tone-gram .ex-head .label{color:var(--c-gram)}
+  .ex.tone-story .ex-head .label{color:var(--c-story)} .ex.tone-talk .ex-head .label{color:var(--c-talk)}
+  .blockhead.bh-gram{background:linear-gradient(120deg,#E8590C,#F59F00)} .blockhead.bh-story{background:linear-gradient(120deg,#2F6BEB,#7C5CFF)}
+  .blockhead.bh-talk{background:linear-gradient(120deg,#D6336C,#F76707)} .blockhead.bh-extra{background:linear-gradient(120deg,#495057,#868E96)}
+  .blockhead.bh-gram h2,.blockhead.bh-story h2,.blockhead.bh-talk h2,.blockhead.bh-extra h2{color:#fff} .blockhead[class*="bh-"] .label{color:#fff;opacity:.85}
+  .ctable{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+  .cc{border-radius:14px;padding:14px 16px;color:#1d1d1f} .cc p{margin:6px 0}
+  .cc.c0{background:#D3F9D8} .cc.c1{background:#D0EBFF} .cc.c2{background:#FFE3E3}
+  .cc-h{font-weight:700;font-size:16px;display:flex;align-items:center;gap:8px}
+  .cc-n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#fff;font-weight:700}
+  .c0 .cc-n{background:#2B8A3E} .c1 .cc-n{background:#1971C2} .c2 .cc-n{background:#C92A2A}
+  .cc-f{font-family:var(--mono);font-size:13px;font-weight:600;background:rgba(255,255,255,.65);border-radius:8px;padding:5px 8px}
+  .cc-w{font-size:14px} .cc-e{font-style:italic;font-size:14.5px}
+  @media (max-width:760px){ .ctable{grid-template-columns:1fr} }
+  .sm-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px} .sm-o{text-align:center;font-weight:700;font-size:16px}
+  .story{background:linear-gradient(180deg,#EDF2FF,#F8F0FC);border-radius:14px;padding:16px;color:#1d1d1f}
+  .st-img{height:220px;border-radius:12px;background-size:cover;background-position:center;margin-bottom:12px}
+  .st-text{font-size:17px;line-height:1.6;margin:0 0 12px}
+  .st-gate{background:#fff;border-radius:12px;padding:12px 14px;border:1px dashed #2F6BEB}
+  .st-q{margin:0 0 8px;font-weight:600} .st-opts{display:flex;gap:8px;flex-wrap:wrap} .st-opts .wq-opt{flex:0 1 auto;color:#1d1d1f;background:#fff}
+  .st-hint{margin:8px 0 0;font-size:14px;color:#495057;min-height:1em}
+  .st-choices{display:flex;flex-direction:column;gap:8px;margin-top:12px} .st-choices .btn{text-align:left;background:#2F6BEB;color:#fff;border-color:#2F6BEB}
+  .st-end{text-align:center;padding:10px} .st-end p{font-size:17px;line-height:1.6}
+  .st-badge{display:inline-block;background:#FFD43B;color:#1d1d1f;font-weight:700;border-radius:99px;padding:5px 14px}
+  .story-found{font-family:var(--mono);font-size:13px;color:var(--ink-soft);margin:10px 0 0}
+  .wheel{background:linear-gradient(135deg,#D6336C,#F76707);border-radius:16px;padding:18px;color:#fff}
+  .wheel-q{font-family:var(--display);font-size:22px;min-height:64px;display:flex;align-items:center} .wheel-q.rolling{opacity:.6}
+  .wheel-ctrl{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px}
+  .wheel-ctrl .btn{background:#fff;color:#C2255C;border-color:#fff;font-weight:700}
+  .wheel-t{font-family:var(--mono);font-size:22px;font-weight:700;min-width:2.2em} .wheel-t.low{color:#FFE066}
+  .wheel-score{margin-left:auto;font-size:14px} .wheel-score .pt{font:inherit;font-weight:700;background:rgba(255,255,255,.25);color:#fff;border:0;border-radius:8px;padding:3px 10px;cursor:pointer}
+  .ctable.c4{grid-template-columns:repeat(4,1fr)} .cc.c3{background:#F3D9FA} .c3 .cc-n{background:#862E9C}
+  .cc .new{font-size:10.5px;font-family:var(--mono);text-transform:uppercase;background:#862E9C;color:#fff;border-radius:99px;padding:2px 7px;margin-left:4px}
+  @media (max-width:900px){ .ctable.c4{grid-template-columns:1fr 1fr} } @media (max-width:560px){ .ctable.c4{grid-template-columns:1fr} }
+  .blockhead.bh-sci{background:linear-gradient(120deg,#0E9F8E,#3BC9DB)} .blockhead.bh-sci h2{color:#fff}
+  .acc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:8px 0 6px}
+  .acc{background:var(--surface-2);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .acc-img{height:170px;background-size:cover;background-position:center}
+  .acc-body{padding:12px 14px} .acc-body h3{margin:0 0 6px;font-size:17px} .acc-body p{margin:0;font-size:15px;line-height:1.6}
+  .credit-line{font-size:11.5px;color:var(--ink-soft);margin:4px 0 14px}
+  @media (max-width:700px){ .acc-grid{grid-template-columns:1fr} }
+  .reading.mona{overflow:hidden} .mona-img{float:right;width:190px;border-radius:12px;margin:0 0 10px 16px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  @media (max-width:560px){ .mona-img{float:none;display:block;width:60%;margin:0 auto 12px} }
+  .case{background:linear-gradient(180deg,#EDF2FF,#FFF4E6);border-radius:14px;padding:16px;color:#1d1d1f}
+  .case h3{margin:14px 0 8px;font-size:17px} .case h3:first-child{margin-top:0}
+  .case-intro{font-size:16px;line-height:1.6;margin:0 0 6px}
+  .sus-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .sus{background:#fff;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.45;border:2px solid transparent}
+  .sus b{display:block;font-size:15.5px} .sus .role{color:#495057;font-size:13px} .sus p{margin:6px 0 0;font-style:italic}
+  .sus.cleared{opacity:.55} .sus.cleared::after{content:"✓ alibi checked";display:block;font-size:12px;font-family:var(--mono);color:#2B8A3E;margin-top:4px}
+  @media (max-width:760px){ .sus-grid{grid-template-columns:1fr 1fr} }
+  .places{display:flex;flex-wrap:wrap;gap:8px}
+  .places .btn{background:#fff;color:#1d1d1f;border-color:#ced4da} .places .btn.done{background:#D3F9D8;border-color:#2B8A3E} .places .btn.on{background:#2F6BEB;color:#fff;border-color:#2F6BEB}
+  .place{margin-top:12px;background:#fff;border-radius:12px;padding:12px 14px;border:1px dashed #2F6BEB}
+  .place .st-img{height:180px}
+  .clue{background:#FFF9DB;border-left:4px solid #F59F00;border-radius:8px;padding:10px 12px;margin:10px 0 0;line-height:1.55}
+  .notebook{background:#fff;border-radius:12px;padding:10px 14px;margin-top:6px} .notebook ol{margin:4px 0 0;padding-left:20px} .notebook li{margin:4px 0;line-height:1.5}
+  .notebook .empty{color:#868e96;font-style:italic;margin:4px 0}
+  .accuse{display:flex;flex-wrap:wrap;gap:8px} .accuse .btn{background:#C92A2A;color:#fff;border-color:#C92A2A}
+  .verdict-box{margin-top:12px;padding:12px 14px;border-radius:12px;line-height:1.6} .verdict-box.ok{background:#D3F9D8} .verdict-box.no{background:#FFE3E3}
+  .why{width:100%;min-height:80px;margin-top:8px}
+  .ctable.exc{grid-template-columns:repeat(3,1fr)} .cc.c4{background:#FFF3BF} .c4 .cc-n{background:#E67700} .cc.c5{background:#C5F6FA} .c5 .cc-n{background:#0C8599}
+  @media (max-width:760px){ .ctable.exc{grid-template-columns:1fr 1fr} } @media (max-width:520px){ .ctable.exc{grid-template-columns:1fr} }
+  .esc-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0}
+  .esc-timer{font-family:var(--mono);font-size:24px;font-weight:700;background:#1d1d1f;color:#69DB7C;border-radius:10px;padding:4px 12px}
+  .esc-timer.low{color:#FF6B6B}
+  .code-slots{display:flex;gap:8px}
+  .code-slots span{display:inline-grid;place-items:center;width:42px;height:50px;border-radius:10px;background:#fff;border:2px solid #ced4da;font-family:var(--mono);font-size:24px;font-weight:700}
+  .code-slots span.got{border-color:#2B8A3E;background:#D3F9D8}
+  .door{margin-top:14px;background:#fff;border-radius:12px;padding:12px 14px;border:2px solid #C92A2A}
+  .door input{font-family:var(--mono);font-size:22px;width:7ch;letter-spacing:.3em;text-align:center;padding:6px;border-radius:8px;border:1.5px solid #adb5bd}
+  .esc-win{background:#D3F9D8;border-radius:12px;padding:14px;margin-top:12px;line-height:1.6;text-align:center}
+</style>
+</head>
+<body>
+<style>
+.ew-back{position:sticky;top:0;z-index:99;display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+  padding:10px 20px;background:linear-gradient(135deg,#6C4CF1,#FF4D8D);color:#fff;
+  font-family:"Inter",system-ui,sans-serif;font-size:14px;font-weight:600}
+.ew-back a{color:#fff;text-decoration:none;background:rgba(255,255,255,.2);padding:6px 13px;border-radius:999px}
+.ew-back a:hover{background:rgba(255,255,255,.34)}
+@media print{.ew-back{display:none}}
+</style>
+<div class="ew-back">
+  <a href="../index.html">&larr; English Workspace</a>
+  <span>Lesson 20 &middot; Rules of the Game</span>
+  <a href="../vocabulary.html" style="margin-left:auto">Vocabulary</a>
+  <a href="../grammar.html">Grammar</a>
+  <a href="../speaking.html">Speaking</a>
+  <a href="../homework.html">Homework</a>
+</div>
+
+<header class="top">
+  <div class="top-inner">
+    <p class="eyebrow">Lesson 20 · Student worksheet</p>
+    <h1>Rules of the Game</h1>
+    <p class="meta"><span>A2+ → B1</span><span>60 min</span><span>14 tasks</span><span>Conditionals · unless · in case</span></p>
+    <div class="tabs" role="tablist">
+      <button class="tab" id="tab-s" role="tab" aria-selected="true" aria-controls="view-s">Worksheet</button>
+      <button class="tab" id="tab-g" role="tab" aria-selected="false" aria-controls="view-g">Grammar</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<section aria-labelledby="tab-s" class="view" id="view-s" role="tabpanel">
+<div class="progress-bar">
+<span class="label">Progress</span>
+<span class="track"><span class="fill" id="fill"></span></span>
+<span class="score" id="score">0 / 0</span>
+</div>
+<div class="intro hero16">
+<div class="hero-img" style="background-image:url(https://images.pexels.com/photos/16543118/pexels-photo-16543118.jpeg?auto=compress&cs=tinysrgb&w=800)"></div>
+<div class="hero-text">
+<h2>Lesson 20 — Rules of the Game</h2>
+<p class="lead">Every game has rules — and every rule has exceptions. <i>It's a goal <b>unless</b> the referee sees a foul. You can play <b>as long as</b> you have shin pads. Take a spare shirt <b>in case</b> it rains.</i> Today: a quick review of all four conditionals, then the words that <b>break the pattern</b>. Plus the true story of how a traffic light changed football — and a locked room you have to escape from!</p>
+</div>
+</div>
+<div class="blockhead bh-sci"><span class="label">Warm-up · review</span><h2>Four kinds of “if”</h2></div>
+<div class="ex tone-sci" data-ex="0" id="ex-0">
+<div class="ex-head"><span class="label">Warm-up 1 · Quick quiz</span></div>
+<h2>Ten fast questions</h2>
+<p class="task">Zero, first, second or third? One try per question — then read the rule.</p>
+<div id="gq" class="wq" aria-live="polite"></div>
+</div>
+<script type="application/json" id="gq-data">[{"q": "If you mix yellow and blue, you ___ green.", "o": ["get", "will got", "would get"], "a": "get", "why": "A fact → zero: Present + Present."}, {"q": "If the shop ___ open, I'll buy some bread.", "o": ["is", "will be", "would be"], "a": "is", "why": "First: no will after if."}, {"q": "If I ___ a dog, I'd call it Rocket.", "o": ["had", "have", "would have"], "a": "had", "why": "Second: if + Past, would."}, {"q": "If we had left earlier, we ___ the train.", "o": ["wouldn't have missed", "didn't miss", "won't miss"], "a": "wouldn't have missed", "why": "Third: would have + V3."}, {"q": "If she ___ more, she'd feel better.", "o": ["slept", "sleeps", "had slept"], "a": "slept", "why": "Second: Past + would."}, {"q": "Which one is about the past that can't change?", "o": ["If I had known, I'd have helped.", "If I know, I'll help.", "If I knew, I'd help."], "a": "If I had known, I'd have helped.", "why": "had + V3 → third conditional."}, {"q": "If you press this button, the machine ___.", "o": ["stops", "would stop", "stopped"], "a": "stops", "why": "Always true → zero."}, {"q": "I'll text you if I ___ late.", "o": ["am", "will be", "would be"], "a": "am", "why": "No will after if."}, {"q": "If I ___ you, I wouldn't do that.", "o": ["were", "am", "will be"], "a": "were", "why": "Advice: If I were you…"}, {"q": "If they hadn't scored in the last minute, they ___ the cup.", "o": ["wouldn't have won", "won't win", "didn't win"], "a": "wouldn't have won", "why": "Third: would have + V3."}]</script>
+<div class="ex tone-sci" data-ex="1" id="ex-1">
+<div class="ex-head"><span class="label">Warm-up 2 · Grammar</span></div>
+<h2>Finish the sentences</h2>
+<p class="task">Look at the other half — which type is it? Write the verb in the right form.</p>
+<ul class="gap-list">
+<li><span class="sentence">If you leave milk in the sun, it <input autocomplete="off" class="wide" data-answer="goes" id="w1" type="text"/> bad. <span class="cue">(go)</span></span></li>
+<li><span class="sentence">If it <input autocomplete="off" class="wide" data-answer="snows" id="w2" type="text"/> tonight, the school will be closed tomorrow. <span class="cue">(snow)</span></span></li>
+<li><span class="sentence">If I <input autocomplete="off" class="wide" data-answer="were|was" id="w3" type="text"/> taller, I'd play basketball. <span class="cue">(be)</span></span></li>
+<li><span class="sentence">If you had asked me, I <input autocomplete="off" class="wide" data-answer="would have helped|&#x27;d have helped" id="w4" type="text"/> you. <span class="cue">(help)</span></span></li>
+<li><span class="sentence">We <input autocomplete="off" class="wide" data-answer="won&#x27;t go|will not go" id="w5" type="text"/> out if it rains. <span class="cue">(not go)</span></span></li>
+<li><span class="sentence">If he <input autocomplete="off" class="wide" data-answer="knew" id="w6" type="text"/> her number, he would call her. <span class="cue">(know)</span></span></li>
+<li><span class="sentence">If I <input autocomplete="off" class="wide" data-answer="hadn&#x27;t lost|had not lost" id="w7" type="text"/> my phone, I would have called you. <span class="cue">(not lose)</span></span></li>
+<li><span class="sentence">If you <input autocomplete="off" class="wide" data-answer="touch" id="w8" type="text"/> a hot pan, you burn your fingers. <span class="cue">(touch)</span></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="1">Check</button>
+<button class="btn ghost" data-reveal="1">Show answers</button>
+<button class="btn ghost" data-hide="1" hidden>Hide answers</button>
+<span class="verdict" data-verdict="1"></span>
+</div>
+</div>
+<div class="ex tone-voc" data-ex="2" id="ex-2">
+<div class="ex-head"><span class="label">Warm-up 3 · Words</span></div>
+<h2>Words from Lesson 19</h2>
+<p class="task">Choose the word for each meaning.</p>
+<ul class="gap-list">
+<li><span class="sentence">to become healthy again → <select data-answer="recover" id="v1"><option value="">—</option><option>injury</option><option>give up</option><option>collapse</option><option>teammate</option><option>comeback</option><option>lately</option><option>clap</option><option>recover</option></select></span></li>
+<li><span class="sentence">damage to the body, e.g. in sport → <select data-answer="injury" id="v2"><option value="">—</option><option>injury</option><option>give up</option><option>collapse</option><option>teammate</option><option>comeback</option><option>lately</option><option>clap</option><option>recover</option></select></span></li>
+<li><span class="sentence">recently, in the last few weeks → <select data-answer="lately" id="v3"><option value="">—</option><option>injury</option><option>give up</option><option>collapse</option><option>teammate</option><option>comeback</option><option>lately</option><option>clap</option><option>recover</option></select></span></li>
+<li><span class="sentence">to stop trying → <select data-answer="give up" id="v4"><option value="">—</option><option>injury</option><option>give up</option><option>collapse</option><option>teammate</option><option>comeback</option><option>lately</option><option>clap</option><option>recover</option></select></span></li>
+<li><span class="sentence">to hit your hands together to show you like something → <select data-answer="clap" id="v5"><option value="">—</option><option>injury</option><option>give up</option><option>collapse</option><option>teammate</option><option>comeback</option><option>lately</option><option>clap</option><option>recover</option></select></span></li>
+<li><span class="sentence">a person in the same team as you → <select data-answer="teammate" id="v6"><option value="">—</option><option>injury</option><option>give up</option><option>collapse</option><option>teammate</option><option>comeback</option><option>lately</option><option>clap</option><option>recover</option></select></span></li>
+<li><span class="sentence">to suddenly fall down because you are ill → <select data-answer="collapse" id="v7"><option value="">—</option><option>injury</option><option>give up</option><option>collapse</option><option>teammate</option><option>comeback</option><option>lately</option><option>clap</option><option>recover</option></select></span></li>
+<li><span class="sentence">a return to success after a difficult time → <select data-answer="comeback" id="v8"><option value="">—</option><option>injury</option><option>give up</option><option>collapse</option><option>teammate</option><option>comeback</option><option>lately</option><option>clap</option><option>recover</option></select></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="2">Check</button>
+<button class="btn ghost" data-reveal="2">Show answers</button>
+<button class="btn ghost" data-hide="2" hidden>Hide answers</button>
+<span class="verdict" data-verdict="2"></span>
+</div>
+</div>
+<div class="blockhead bh-gram"><span class="label">Part 1 · new grammar</span><h2>Rules that break the rules</h2></div>
+<div class="ctable exc">
+<div class="cc c0"><div class="cc-h"><span class="cc-n">1</span> unless</div><p class="cc-f">unless = if … not</p><p class="cc-e">You can't play unless you have boots.<br/>= …if you don't have boots.</p></div>
+<div class="cc c1"><div class="cc-h"><span class="cc-n">2</span> as long as</div><p class="cc-f">as long as = only if</p><p class="cc-e">You can play as long as you wear shin pads.</p></div>
+<div class="cc c2"><div class="cc-h"><span class="cc-n">3</span> in case</div><p class="cc-f">in case = because it might happen</p><p class="cc-e">Take a jacket in case it gets cold.</p></div>
+<div class="cc c3"><div class="cc-h"><span class="cc-n">4</span> when ≠ if</div><p class="cc-f">when = sure · if = maybe</p><p class="cc-e">I'll call you when I get home. / …if I'm late.</p></div>
+<div class="cc c4"><div class="cc-h"><span class="cc-n">5</span> if you will…</div><p class="cc-f">will after if = polite request</p><p class="cc-e">If you'll wait a moment, I'll get the coach.</p></div>
+<div class="cc c5"><div class="cc-h"><span class="cc-n">6</span> other endings</div><p class="cc-f">might / can / imperative</p><p class="cc-e">If it rains, we might stay in. If you see Max, tell him!</p></div>
+</div>
+<div class="note"><span class="label">Remember</span>After <b>unless, as long as, in case, when</b> — the same as after <i>if</i>: <b>no will</b> for the future. <i>Take an umbrella in case it <b>rains</b></i> — not <s>will rain</s>.</div>
+<div class="ex tone-gram" data-ex="3" id="ex-3">
+<div class="ex-head"><span class="label">Exercise 1 · Grammar</span></div>
+<h2>if or unless?</h2>
+<p class="task"><b>unless</b> already has “not” inside. So: <i>unless you hurry</i> = <i>if you don't hurry</i>. Never “unless … don't”!</p>
+<ul class="gap-list">
+<li><span class="sentence">You can't come in <select data-answer="unless" id="u1"><option value="">—</option><option>if</option><option>unless</option></select> you have a ticket.</span></li>
+<li><span class="sentence"><select data-answer="if" id="u2"><option value="">—</option><option>if</option><option>unless</option></select> you have a ticket, you can come in.</span></li>
+<li><span class="sentence">I won't go <select data-answer="unless" id="u3"><option value="">—</option><option>if</option><option>unless</option></select> you come with me.</span></li>
+<li><span class="sentence"><select data-answer="if" id="u4"><option value="">—</option><option>if</option><option>unless</option></select> it doesn't rain, we'll play outside.</span></li>
+<li><span class="sentence"><select data-answer="unless" id="u5"><option value="">—</option><option>if</option><option>unless</option></select> you hurry, you'll miss the start.</span></li>
+<li><span class="sentence">The referee stops the game <select data-answer="if" id="u6"><option value="">—</option><option>if</option><option>unless</option></select> a player is badly hurt.</span></li>
+<li><span class="sentence">Don't call me <select data-answer="unless" id="u7"><option value="">—</option><option>if</option><option>unless</option></select> it's really important.</span></li>
+<li><span class="sentence"><select data-answer="if" id="u8"><option value="">—</option><option>if</option><option>unless</option></select> you don't understand, ask me.</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="3">Check</button>
+<button class="btn ghost" data-reveal="3">Show answers</button>
+<button class="btn ghost" data-hide="3" hidden>Hide answers</button>
+<span class="verdict" data-verdict="3"></span>
+</div>
+</div>
+<div class="ex tone-gram" data-ex="4" id="ex-4">
+<div class="ex-head"><span class="label">Exercise 2 · Grammar</span></div>
+<h2>The rule book</h2>
+<p class="task">unless, as long as or in case? Each one is used three times… almost!</p>
+<ul class="gap-list">
+<li><span class="sentence">Take a jacket <select data-answer="in case" id="l1"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> it gets cold.</span></li>
+<li><span class="sentence">You can use my phone <select data-answer="as long as" id="l2"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> you give it back in ten minutes.</span></li>
+<li><span class="sentence">A goal doesn't count <select data-answer="unless" id="l3"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> the whole ball crosses the line.</span></li>
+<li><span class="sentence">I'll write down the score <select data-answer="in case" id="l4"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> we forget it.</span></li>
+<li><span class="sentence">Players can wear any boots <select data-answer="as long as" id="l5"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> they are safe.</span></li>
+<li><span class="sentence">The match will go on <select data-answer="unless" id="l6"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> there's a thunderstorm.</span></li>
+<li><span class="sentence">Bring some money <select data-answer="in case" id="l7"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> you want to buy a drink.</span></li>
+<li><span class="sentence">You'll be fine <select data-answer="as long as" id="l8"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> you warm up before the game.</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="4">Check</button>
+<button class="btn ghost" data-reveal="4">Show answers</button>
+<button class="btn ghost" data-hide="4" hidden>Hide answers</button>
+<span class="verdict" data-verdict="4"></span>
+</div>
+</div>
+<div class="ex tone-gram" data-ex="5" id="ex-5">
+<div class="ex-head"><span class="label">Exercise 3 · Grammar</span></div>
+<h2>in case or if?</h2>
+<p class="task"><b>in case</b> = I do it now, because something <i>might</i> happen. <b>if</b> = I do it only when it happens.</p>
+<ul class="gap-list">
+<li><span class="sentence">I'll take my phone <select data-answer="in case" id="c1"><option value="">—</option><option>in case</option><option>if</option></select> you need to call me.</span></li>
+<li><span class="sentence">Call me <select data-answer="if" id="c2"><option value="">—</option><option>in case</option><option>if</option></select> you need help.</span></li>
+<li><span class="sentence">Let's buy extra snacks <select data-answer="in case" id="c3"><option value="">—</option><option>in case</option><option>if</option></select> more friends come.</span></li>
+<li><span class="sentence"><select data-answer="if" id="c4"><option value="">—</option><option>in case</option><option>if</option></select> more friends come, we'll order pizza.</span></li>
+<li><span class="sentence">Write the address down <select data-answer="in case" id="c5"><option value="">—</option><option>in case</option><option>if</option></select> you forget it.</span></li>
+<li><span class="sentence"><select data-answer="if" id="c6"><option value="">—</option><option>in case</option><option>if</option></select> you forget the address, ask a police officer.</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="5">Check</button>
+<button class="btn ghost" data-reveal="5">Show answers</button>
+<button class="btn ghost" data-hide="5" hidden>Hide answers</button>
+<span class="verdict" data-verdict="5"></span>
+</div>
+</div>
+<div class="ex tone-gram" data-ex="6" id="ex-6">
+<div class="ex-head"><span class="label">Exercise 4 · Grammar</span></div>
+<h2>when or if?</h2>
+<p class="task"><b>when</b> — I'm sure it will happen. <b>if</b> — maybe it will, maybe not.</p>
+<ul class="gap-list">
+<li><span class="sentence">I'll call you <select data-answer="when" id="n1"><option value="">—</option><option>when</option><option>if</option></select> I get home.</span></li>
+<li><span class="sentence"><select data-answer="if" id="n2"><option value="">—</option><option>when</option><option>if</option></select> I win the lottery, I'll buy a house for my parents.</span></li>
+<li><span class="sentence"><select data-answer="when" id="n3"><option value="">—</option><option>when</option><option>if</option></select> the match finishes, we'll go for pizza.</span></li>
+<li><span class="sentence"><select data-answer="if" id="n4"><option value="">—</option><option>when</option><option>if</option></select> it's sunny tomorrow, we'll go to the lake.</span></li>
+<li><span class="sentence">I'll do my homework <select data-answer="when" id="n5"><option value="">—</option><option>when</option><option>if</option></select> I come back from training.</span></li>
+<li><span class="sentence">Don't worry <select data-answer="if" id="n6"><option value="">—</option><option>when</option><option>if</option></select> you don't understand everything.</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="6">Check</button>
+<button class="btn ghost" data-reveal="6">Show answers</button>
+<button class="btn ghost" data-hide="6" hidden>Hide answers</button>
+<span class="verdict" data-verdict="6"></span>
+</div>
+</div>
+<div class="ex tone-gram" data-ex="7" id="ex-7">
+<div class="ex-head"><span class="label">Exercise 5 · Grammar</span></div>
+<h2>Rule breaker or rule keeper?</h2>
+<p class="task">Some sentences break the “normal” rules — and that's OK. Others are just wrong. <b>True</b> = correct English, <b>False</b> = a mistake.</p>
+<ul class="gap-list">
+<li><span class="sentence">If you'll wait here a moment, I'll get the manager.</span><span class="tf" data-answer="true" data-tf="rb1"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">If it will rain tomorrow, we'll stay at home.</span><span class="tf" data-answer="false" data-tf="rb2"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">If you see Max, tell him to call me.</span><span class="tf" data-answer="true" data-tf="rb3"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">If you've finished the test, you can leave.</span><span class="tf" data-answer="true" data-tf="rb4"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">When I'll be eighteen, I'll learn to drive.</span><span class="tf" data-answer="false" data-tf="rb5"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">If I would have more time, I'd read more.</span><span class="tf" data-answer="false" data-tf="rb6"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Unless you don't hurry, you'll be late.</span><span class="tf" data-answer="false" data-tf="rb7"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">If it rains, we might stay at home.</span><span class="tf" data-answer="true" data-tf="rb8"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">If I was you, I'd say sorry.</span><span class="tf" data-answer="true" data-tf="rb9"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Take an umbrella in case it will rain.</span><span class="tf" data-answer="false" data-tf="rb10"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="7">Check</button>
+<button class="btn ghost" data-reveal="7">Show answers</button>
+<button class="btn ghost" data-hide="7" hidden>Hide answers</button>
+<span class="verdict" data-verdict="7"></span>
+</div>
+</div>
+<div class="ex tone-gram" data-ex="8" id="ex-8">
+<div class="ex-head"><span class="label">Exercise 6 · Bonus</span><span class="pill">Challenge</span></div>
+<h2>Mixed conditionals</h2>
+<p class="task">The past changes the present: <i>If I <b>had slept</b> (past), I <b>wouldn't be</b> tired (now).</i> A B1+ challenge!</p>
+<ul class="gap-list">
+<li><span class="sentence"><i>I didn't sleep last night, so I'm tired now.</i><br/>→ If I had slept, I <input autocomplete="off" class="wide" data-answer="wouldn&#x27;t be|would not be" id="m1" type="text"/> tired now.</span></li>
+<li><span class="sentence"><i>I didn't have breakfast, so I'm hungry.</i><br/>→ If I <input autocomplete="off" class="wide" data-answer="had had|&#x27;d had" id="m2" type="text"/> breakfast, I wouldn't be hungry.</span></li>
+<li><span class="sentence"><i>He broke his leg, so he isn't playing today.</i><br/>→ If he hadn't broken his leg, he <input autocomplete="off" class="wide" data-answer="would be playing|&#x27;d be playing|would play" id="m3" type="text"/> today.</span></li>
+<li><span class="sentence"><i>I'm not good at maths, so I failed the test.</i><br/>→ If I were good at maths, I <input autocomplete="off" class="wide" data-answer="wouldn&#x27;t have failed|would not have failed" id="m4" type="text"/> the test.</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="8">Check</button>
+<button class="btn ghost" data-reveal="8">Show answers</button>
+<button class="btn ghost" data-hide="8" hidden>Hide answers</button>
+<span class="verdict" data-verdict="8"></span>
+</div>
+</div>
+<div class="blockhead bh-story"><span class="label">Part 2 · a true story</span><h2>Red, yellow… stop!</h2></div>
+<div class="ex tone-story" data-ex="9" id="ex-9">
+<div class="ex-head"><span class="label">Exercise 7 · Reading</span></div>
+<h2>How a traffic light changed football</h2>
+<p class="task">Read the true story. Then answer — and tell me: is the card system fair?</p>
+<div class="reading">
+<div class="st-img" style="background-image:url(https://images.pexels.com/photos/17386108/pexels-photo-17386108.jpeg?auto=compress&cs=tinysrgb&w=800)"></div>
+<p>Before 1970 there were no yellow or red cards in football. If a referee wanted to warn a player, he simply told him. If he wanted to send a player off, he told him too — but sometimes the player didn't understand, especially if he spoke a different language.</p>
+<p>At the 1966 World Cup in England this caused chaos. In the quarter-final between England and Argentina, the German referee sent off the Argentine captain, <b>Antonio Rattín</b>. Rattín refused to leave the pitch — he said he didn't understand what the referee wanted. The game stopped for several minutes. And the next day two English players, the brothers <b>Jack and Bobby Charlton</b>, read in the newspapers that the referee had warned them during the match. Nobody had told them!</p>
+<p><b>Ken Aston</b>, an English ex-referee who was in charge of all the referees at the tournament, was driving through London after the game. He stopped at a traffic light — and suddenly he had an idea. <b>Yellow</b>: be careful. <b>Red</b>: stop, you're off.</p>
+<p>The cards were used for the first time at the 1970 World Cup in Mexico. Now every player understands the referee, whatever language they speak. The first player who got a red card at a World Cup was Carlos Caszely of Chile, in 1974.</p>
+<p class="credit-line">Photo: Pexels (free to use).</p>
+</div>
+<h3>1. True or false?</h3>
+<ul class="gap-list">
+<li><span class="sentence">Before 1970, referees used cards of different colours.</span><span class="tf" data-answer="false" data-tf="rt1"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Rattín said he didn't understand the referee.</span><span class="tf" data-answer="true" data-tf="rt2"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">The Charlton brothers learnt about their warnings from the newspapers.</span><span class="tf" data-answer="true" data-tf="rt3"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Ken Aston got his idea at a football stadium.</span><span class="tf" data-answer="false" data-tf="rt4"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Cards were used for the first time at the 1970 World Cup.</span><span class="tf" data-answer="true" data-tf="rt5"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">The first red card at a World Cup was shown in 1970.</span><span class="tf" data-answer="false" data-tf="rt6"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+</ul>
+<h3>2. Write the rules</h3>
+<p class="task" style="margin-bottom:6px">Complete the football rules.</p>
+<ul class="gap-list">
+<li><span class="sentence">A goal doesn't count <select data-answer="unless" id="k1"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> the whole ball crosses the line.</span></li>
+<li><span class="sentence">You can play in the next match <select data-answer="as long as" id="k2"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> you don't get a red card.</span></li>
+<li><span class="sentence">Referees carry a second whistle <select data-answer="in case" id="k3"><option value="">—</option><option>unless</option><option>as long as</option><option>in case</option></select> the first one breaks.</span></li>
+<li><span class="sentence"><select data-answer="if" id="k4"><option value="">—</option><option>if</option><option>unless</option><option>in case</option></select> a player gets two yellow cards, he gets a red card.</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="9">Check</button>
+<button class="btn ghost" data-reveal="9">Show answers</button>
+<button class="btn ghost" data-hide="9" hidden>Hide answers</button>
+<span class="verdict" data-verdict="9"></span>
+</div>
+</div>
+<div class="blockhead bh-talk"><span class="label">Part 3 · escape room</span><h2>Locked in the locker room</h2></div>
+<div class="ex tone-talk" data-ex="10" id="ex-10">
+<div class="ex-head"><span class="label">Exercise 8 · Escape room</span></div>
+<h2>Can you get out?</h2>
+<p class="task">Open the locks in any order. Each lock gives you one digit of the door code. Then type the code and escape!</p>
+<div id="esc" class="case"></div>
+</div>
+<script type="application/json" id="esc-data">{"intro": "After training you stayed in the locker room too long. Now the door is locked, and the cleaner has gone home! The door has a 4-digit lock. Find the digits: open the four locks in the room. Each lock has two grammar questions. You have <b>8 minutes</b> — every wrong answer costs 30 seconds.", "img": "https://images.pexels.com/photos/20303475/pexels-photo-20303475.jpeg?auto=compress&cs=tinysrgb&w=800", "time": 480, "code": "1970", "locks": [{"name": "📋 The coach's whiteboard", "text": "The coach has written a message on the board: <i>“Nobody leaves this room…”</i>", "qs": [{"q": "Nobody leaves this room ___ all four locks are open.", "o": ["unless", "if", "in case"], "a": "unless", "h": "unless = if not: nobody leaves if the locks are not open."}, {"q": "___ you open the first lock, you'll get the first digit.", "o": ["If", "Unless", "In case"], "a": "If", "h": "A normal first conditional."}]}, {"name": "🎒 The kit bag", "text": "Inside the bag there's a torch, a plaster and a note: <i>“Packed by Mum.”</i>", "qs": [{"q": "Mum packed a torch ___ the lights go out.", "o": ["in case", "unless", "as long as"], "a": "in case", "h": "Because it might happen → in case."}, {"q": "Take the plaster ___ someone gets hurt.", "o": ["in case", "unless", "when"], "a": "in case", "h": "A precaution → in case."}]}, {"name": "📓 The referee's notebook", "text": "A voice from the corridor! It's the old referee: <i>“Wait, I'll help you…”</i>", "qs": [{"q": "“If you ___ wait a moment, I'll slide my notebook under the door.”", "o": ["will", "would be", "are going"], "a": "will", "h": "A polite request: If you will wait…"}, {"q": "“If you ___ page 7, you'll know the next digit.”", "o": ["'ve read", "will read", "would read"], "a": "'ve read", "h": "if + Present Perfect: if you have read…"}]}, {"name": "🏆 The trophy cabinet", "text": "A sign on the glass: <i>“Look, but don't touch!”</i>", "qs": [{"q": "You can open the cabinet ___ you don't touch the cup.", "o": ["as long as", "unless", "in case"], "a": "as long as", "h": "only if → as long as."}, {"q": "“If I had read the rules yesterday, I ___ stuck here now!”", "o": ["wouldn't be", "won't be", "wouldn't have"], "a": "wouldn't be", "h": "Mixed: past → now = would be."}]}], "win": "The lock clicks and the door opens! 🎉 <b>1970</b> — do you recognise the number? It's the year when yellow and red cards came to the World Cup."}</script>
+<div class="blockhead bh-talk"><span class="label">Part 4 · speaking</span><h2>Rules talk</h2></div>
+<div class="ex tone-talk" data-ex="11" id="ex-11">
+<div class="ex-head"><span class="label">Exercise 9 · Speaking game</span></div>
+<h2>Spin the wheel</h2>
+<p class="task">Press <b>Spin</b> and talk for <b>one minute</b>. Use <i>unless, as long as</i> or <i>in case</i> at least three times during the game. Then spin for me!</p>
+<div class="wheel">
+<div class="wheel-q" id="wheel-q">Press “Spin” to get a question…</div>
+<div class="wheel-ctrl"><button type="button" class="btn" id="wheel-spin">🎡 Spin</button><span class="wheel-t" id="wheel-t">60</span>
+<span class="wheel-score">You <button type="button" class="pt" data-p="me">0</button> · Teacher <button type="button" class="pt" data-p="t">0</button></span></div>
+</div>
+</div>
+<script type="application/json" id="wheel-data">["Which football rule would you change? Why?", "What would happen if there were no referees?", "What's the strangest rule at your school?", "If you could make one rule for your family, what would it be?", "What do you always take with you in case something goes wrong?", "Have you ever got a “yellow card” at school or at home? What happened?", "Is VAR good or bad for football? Why?", "What will you do this weekend, unless the weather is terrible?", "Which is more important: talent or hard work? Why?", "If you had been the referee in 1966, what would you have done?", "What rules do you have for using your phone?", "Should young players head the ball? Why or why not?", "Which sport has the strangest rules?", "What do you do when you don't agree with a teacher?", "If you were a referee, would you be strict or friendly?", "Tell me about a game you invented as a child.", "Which rule do you sometimes break?", "What are you allowed to do as long as your parents say yes?", "Is fair play important? Give an example.", "What would you do if your team lost because of a referee's mistake?"]</script>
+<div class="blockhead bh-extra"><span class="label">Extra · if we have time</span><h2>One more round</h2></div>
+<div class="ex extra tone-extra" data-ex="12" id="ex-12">
+<div class="ex-head"><span class="label">Exercise 10 · Extra</span></div>
+<h2>Say it with unless</h2>
+<p class="task">Rewrite with <i>unless</i>. Remember: no “not” after unless!</p>
+<ul class="gap-list">
+<li><span class="sentence"><i>If you don't train, you won't get better.</i><br/>→ Unless you <input autocomplete="off" data-answer="train" id="x1" type="text"/>, you won't get better.</span></li>
+<li><span class="sentence"><i>If it doesn't stop raining, they'll cancel the match.</i><br/>→ They'll cancel the match unless it <input autocomplete="off" data-answer="stops" id="x2" type="text"/> raining.</span></li>
+<li><span class="sentence"><i>I won't go if you don't come.</i><br/>→ I won't go unless you <input autocomplete="off" data-answer="come" id="x3" type="text"/>.</span></li>
+<li><span class="sentence"><i>If he doesn't say sorry, I won't talk to him.</i><br/>→ I won't talk to him unless he <input autocomplete="off" data-answer="says" id="x4" type="text"/> sorry.</span></li>
+<li><span class="sentence"><i>You can't go in if you don't have a ticket.</i><br/>→ You can't go in unless you <input autocomplete="off" data-answer="have" id="x5" type="text"/> a ticket.</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="12">Check</button>
+<button class="btn ghost" data-reveal="12">Show answers</button>
+<button class="btn ghost" data-hide="12" hidden>Hide answers</button>
+<span class="verdict" data-verdict="12"></span>
+</div>
+</div>
+<div class="ex extra tone-extra" data-ex="13" id="ex-13">
+<div class="ex-head"><span class="label">Exercise 11 · Writing</span><span class="pill">Homework</span></div>
+<h2>Invent a game</h2>
+<p class="task">Invent a new sport or game and write its rules — 80–100 words. How many players? What do you need? How do you win? What is not allowed?</p>
+<p><b>Checklist:</b> <i>if</i> · <i>unless</i> · <i>as long as</i> · <i>in case</i> · one <i>when</i> · one second conditional (<i>If I were the referee, I'd…</i>) · capital <b>I</b>!</p>
+<textarea id="writing2" placeholder="My game is called Bin Ball. You need two teams of three players and an old bin…"></textarea>
+<div class="ex-foot"><span class="verdict" id="wcount2">0 words</span></div>
+</div>
+<div class="ex" style="background:var(--surface-2); box-shadow:none">
+<div class="ex-head"><span class="label">Homework</span></div>
+<p style="margin:0 0 8px">The <a href="../homework.html">Homework page</a> shows the exact list and updates itself.</p>
+<ol style="margin-bottom:0">
+<li><b>Exercise 11:</b> <i>Invent a game</i>, 80–100 words. This is the main task.</li>
+<li>This page: every exercise that isn't done yet — and escape from the locker room if you haven't!</li>
+<li>Lesson 19: <i>What I've been up to</i>, if it isn't finished.</li>
+</ol>
+</div>
+</section>
+<section aria-labelledby="tab-g" class="view" hidden="" id="view-g" role="tabpanel">
+<div class="intro">
+<h2>Граматика уроку</h2>
+<p class="lead">Чотири типи умовних речень — це «правила гри». Сьогодні — <b>винятки й особливі слова</b>: unless, as long as, in case, when, а ще випадки, коли після if можна will, наказовий спосіб чи might.</p>
+</div>
+<div class="tense">
+<span class="label">01 · повторення</span>
+<h2>0 · 1 · 2 · 3</h2>
+<div class="tbl-scroll"><table>
+<tr><th>тип</th><th>форма</th><th>приклад</th></tr>
+<tr><td><b>Zero</b></td><td class="irr">If + Present, Present</td><td><i>If you touch a hot pan, you burn your fingers.</i></td></tr>
+<tr><td><b>First</b></td><td class="irr">If + Present, will + V</td><td><i>If it snows, the school will be closed.</i></td></tr>
+<tr><td><b>Second</b></td><td class="irr">If + Past, would + V</td><td><i>If I were taller, I'd play basketball.</i></td></tr>
+<tr><td><b>Third</b></td><td class="irr">If + had V3, would have V3</td><td><i>If you had asked, I'd have helped.</i></td></tr>
+</table></div>
+</div>
+<div class="tense">
+<span class="label">02 · слова замість if</span>
+<h2>unless · as long as · in case</h2>
+<div class="tbl-scroll"><table>
+<tr><th>слово</th><th>значення</th><th>приклад</th></tr>
+<tr><td><b>unless</b></td><td>якщо не (= if … not)</td><td><i>You can't play <b>unless</b> you have boots.</i></td></tr>
+<tr><td><b>as long as</b></td><td>за умови, що; тільки якщо</td><td><i>You can play <b>as long as</b> you wear shin pads.</i></td></tr>
+<tr><td><b>in case</b></td><td>на випадок, якщо (робимо заздалегідь)</td><td><i>Take a jacket <b>in case</b> it gets cold.</i></td></tr>
+<tr><td><b>when</b></td><td>коли — точно станеться</td><td><i>I'll call you <b>when</b> I get home.</i></td></tr>
+</table></div>
+<div class="note"><span class="label">Увага</span>Після <i>unless</i> немає ще одного «не»: <span class="wrong">Unless you don't hurry</span> → <i>Unless you hurry…</i> Після всіх цих слів, як і після if, — <b>без will</b>.</div>
+<p><b>in case чи if?</b> <i>I'll take an umbrella in case it rains</i> — беру парасольку <b>зараз</b>, бо може піти дощ. <i>I'll take a taxi if it rains</i> — візьму таксі, <b>тільки якщо</b> піде дощ.</p>
+</div>
+<div class="tense">
+<span class="label">03 · дозволені «порушення»</span>
+<h2>Коли правила гнуться</h2>
+<div class="tbl-scroll"><table>
+<tr><th>виняток</th><th>приклад</th><th>чому</th></tr>
+<tr><td>will після if</td><td><i>If you'll wait a moment, I'll get the coach.</i></td><td>ввічливе прохання / згода (= якщо ви будете ласкаві почекати)</td></tr>
+<tr><td>наказовий спосіб</td><td><i>If you see Max, tell him to call me.</i></td><td>порада чи інструкція замість will</td></tr>
+<tr><td>might / can / could</td><td><i>If it rains, we might stay at home.</i></td><td>«можливо» замість will</td></tr>
+<tr><td>if + Present Perfect</td><td><i>If you've finished, you can go.</i></td><td>дія вже завершена</td></tr>
+<tr><td>If I was you</td><td><i>If I was you, I'd say sorry.</i></td><td>розмовний варіант; <i>were</i> — правильніше</td></tr>
+</table></div>
+</div>
+<div class="tense">
+<span class="label">04 · бонус</span>
+<h2>Mixed conditionals</h2>
+<div class="form">
+      минуле → тепер: If I <b>had slept</b>, I <b>wouldn't be</b> tired now.<br/>
+      тепер → минуле: If I <b>were</b> good at maths, I <b>wouldn't have failed</b> the test.
+    </div>
+</div>
+<div class="tense">
+<span class="label">05 · пастки</span>
+<h2>Типові помилки</h2>
+<div class="tbl-scroll"><table>
+<tr><th>неправильно</th><th>правильно</th><th>чому</th></tr>
+<tr><td><span class="wrong">Take an umbrella in case it will rain.</span></td><td class="irr">…in case it rains.</td><td>після in case — без will</td></tr>
+<tr><td><span class="wrong">When I'll be 18…</span></td><td class="irr">When I'm 18…</td><td>після when — без will</td></tr>
+<tr><td><span class="wrong">Unless you don't hurry…</span></td><td class="irr">Unless you hurry…</td><td>unless уже має «не»</td></tr>
+<tr><td><span class="wrong">If it will rain tomorrow…</span></td><td class="irr">If it rains tomorrow…</td><td>will після if — тільки для прохань</td></tr>
+</table></div>
+</div>
+</section>
+</main>
+
+<footer>Lesson 20 · Rules of the Game. Conditionals review and exceptions. Photos: Pexels (free to use).</footer>
+
+<script>
+(function(){
+  "use strict";
+  var LS = "ew-l20:";
+  function save(k,v){ try{ localStorage.setItem(LS+k, v); }catch(e){} }
+  function load(k){ try{ return localStorage.getItem(LS+k); }catch(e){ return null; } }
+
+  /* ---- tabs (built from whatever tabs this page has) ---- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var views = tabs.map(function(t){ return document.getElementById(t.getAttribute("aria-controls")); });
+  var PAGEKEY = "tab:" + (document.body ? document.title : "x") + ":" + tabs.length;
+  tabs.forEach(function(t,i){
+    t.addEventListener("click", function(){
+      tabs.forEach(function(x,j){
+        x.setAttribute("aria-selected", j===i ? "true":"false");
+        if(views[j]) views[j].hidden = j!==i;
+      });
+      save(PAGEKEY, String(i));
+      window.scrollTo(0,0);
+    });
+  });
+  var savedTab = Number(load(PAGEKEY));
+  var startTab = (savedTab > 0 && tabs[savedTab]) ? tabs[savedTab] : tabs[0];
+  if(startTab) startTab.click();
+  window.scrollTo(0,0);
+
+  /* ---- normalisation ---- */
+  function norm(s){
+    return String(s||"").toLowerCase().trim()
+      .replace(/[‘’ʼ`]/g,"'")
+      .replace(/[.,!?;:]+$/,"")
+      .replace(/\s+/g," ");
+  }
+  function matches(val, answer){
+    return answer.split("|").map(norm).indexOf(norm(val)) !== -1;
+  }
+
+  var sheet = document.getElementById("view-s");
+  if(!sheet) return;
+
+  var state = {};
+  var scoreEl = document.getElementById("score");
+  var fillEl = document.getElementById("fill");
+  var TOTAL = sheet.querySelectorAll("[data-answer]").length;
+  if(scoreEl) scoreEl.textContent = "0 / " + TOTAL;
+
+  function updateScore(){
+    var n = 0;
+    for(var k in state){ if(state[k]) n++; }
+    if(scoreEl) scoreEl.textContent = n + " / " + TOTAL;
+    if(fillEl) fillEl.style.width = (TOTAL ? (n/TOTAL*100) : 0) + "%";
+  }
+
+  sheet.querySelectorAll("input[type=text], select, textarea").forEach(function(el){
+    if(!el.id) return;
+    var v = load(el.id);
+    if(v !== null) el.value = v;
+    el.addEventListener("input", function(){ save(el.id, el.value); el.classList.remove("ok","bad"); });
+    el.addEventListener("change", function(){ save(el.id, el.value); el.classList.remove("ok","bad"); });
+  });
+
+  sheet.querySelectorAll(".tf").forEach(function(group){
+    var key = group.getAttribute("data-tf");
+    var stored = load(key);
+    group.querySelectorAll("button").forEach(function(b){
+      if(stored === b.value) b.setAttribute("aria-pressed","true");
+      b.addEventListener("click", function(){
+        group.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed","false"); x.classList.remove("ok","bad"); });
+        b.setAttribute("aria-pressed","true");
+        save(key, b.value);
+      });
+    });
+  });
+
+  sheet.querySelectorAll(".rgroup").forEach(function(g){
+    var key = g.getAttribute("data-radio");
+    var stored = load("r:"+key);
+    g.querySelectorAll("input[type=radio]").forEach(function(r){
+      if(stored === r.value) r.checked = true;
+      r.addEventListener("change", function(){
+        save("r:"+key, r.value);
+        g.querySelectorAll(".choice").forEach(function(c){ c.classList.remove("ok","bad"); });
+      });
+    });
+  });
+
+  function checkBox(box, reveal){
+    var n = 0, right = 0;
+
+    box.querySelectorAll("input[type=text][data-answer], select[data-answer]").forEach(function(el){
+      var ans = el.getAttribute("data-answer");
+      n++;
+      if(reveal){ el.value = ans.split("|")[0]; save(el.id, el.value); }
+      var good = matches(el.value, ans);
+      el.classList.toggle("ok", good);
+      el.classList.toggle("bad", !good);
+      state[el.id] = good;
+      if(good) right++;
+    });
+
+    box.querySelectorAll(".tf[data-answer]").forEach(function(g){
+      var ans = g.getAttribute("data-answer");
+      var key = g.getAttribute("data-tf");
+      n++;
+      g.querySelectorAll("button").forEach(function(b){
+        if(reveal){
+          b.setAttribute("aria-pressed", b.value===ans ? "true":"false");
+          if(b.value===ans) save(key, b.value);
+        }
+        b.classList.remove("ok","bad");
+        if(b.getAttribute("aria-pressed")==="true") b.classList.add(b.value===ans ? "ok" : "bad");
+      });
+      var chosen = g.querySelector('button[aria-pressed="true"]');
+      var good = !!chosen && chosen.value===ans;
+      state[key] = good;
+      if(good) right++;
+    });
+
+    box.querySelectorAll(".rgroup[data-answer]").forEach(function(g){
+      var ans = g.getAttribute("data-answer");
+      var key = g.getAttribute("data-radio");
+      n++;
+      g.querySelectorAll("input[type=radio]").forEach(function(r){
+        if(reveal && r.value===ans){ r.checked = true; save("r:"+key, r.value); }
+        r.parentElement.classList.remove("ok","bad");
+        if(r.checked) r.parentElement.classList.add(r.value===ans ? "ok":"bad");
+      });
+      var sel = g.querySelector("input[type=radio]:checked");
+      var good = !!sel && sel.value===ans;
+      state["r:"+key] = good;
+      if(good) right++;
+    });
+
+    return {n:n, right:right};
+  }
+
+  sheet.querySelectorAll("[data-check]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var id = btn.getAttribute("data-check");
+      var box = sheet.querySelector('.ex[data-ex="'+id+'"]');
+      var r = checkBox(box, false);
+      var v = box.querySelector('[data-verdict="'+id+'"]');
+      v.textContent = r.right + " / " + r.n + (r.right===r.n ? " — perfect!" : " correct");
+      v.className = "verdict " + (r.right===r.n ? "good" : (r.right >= r.n/2 ? "" : "poor"));
+      updateScore();
+    });
+  });
+
+  /* ---- Show answers / Hide answers ----
+     Before revealing, the student's own answers are saved as a snapshot
+     (also in localStorage, so Hide still works after a reload).
+     Hide puts that snapshot back — empty fields become empty again. */
+  function takeSnap(box){
+    var s = {i:{}, tf:{}, r:{}};
+    box.querySelectorAll("input[type=text][data-answer], select[data-answer]").forEach(function(el){ s.i[el.id] = el.value; });
+    box.querySelectorAll(".tf[data-answer]").forEach(function(g){ var b = g.querySelector('button[aria-pressed="true"]'); s.tf[g.getAttribute("data-tf")] = b ? b.value : null; });
+    box.querySelectorAll(".rgroup[data-answer]").forEach(function(g){ var r = g.querySelector("input[type=radio]:checked"); s.r[g.getAttribute("data-radio")] = r ? r.value : null; });
+    return s;
+  }
+  function unsave(k){ try{ localStorage.removeItem(LS+k); }catch(e){} }
+  function putSnap(box, s){
+    var forget = [];
+    Object.keys(s.i).forEach(function(id){
+      var el = document.getElementById(id); if(!el) return;
+      el.value = s.i[id]; el.classList.remove("ok","bad"); save(id, el.value); delete state[id];
+      el.dispatchEvent(new Event("input", {bubbles:true}));
+    });
+    Object.keys(s.tf).forEach(function(k){
+      var g = box.querySelector('.tf[data-tf="'+k+'"]'); if(!g) return;
+      g.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed", b.value===s.tf[k] ? "true":"false"); b.classList.remove("ok","bad"); });
+      if(s.tf[k] === null){ unsave(k); forget.push("tf:"+k); } else save(k, s.tf[k]);
+      delete state[k];
+    });
+    Object.keys(s.r).forEach(function(k){
+      var g = box.querySelector('.rgroup[data-radio="'+k+'"]'); if(!g) return;
+      g.querySelectorAll("input[type=radio]").forEach(function(r){ r.checked = r.value===s.r[k]; r.parentElement.classList.remove("ok","bad"); });
+      if(s.r[k] === null){ unsave("r:"+k); forget.push("radio:"+k); } else save("r:"+k, s.r[k]);
+      delete state["r:"+k];
+    });
+    document.dispatchEvent(new CustomEvent("ew:forget", {detail: forget}));
+  }
+  function hideBtn(id){ return sheet.querySelector('[data-hide="'+id+'"]'); }
+
+  sheet.querySelectorAll("[data-reveal]").forEach(function(btn){
+    var id = btn.getAttribute("data-reveal");
+    if(load("snap:"+id) && hideBtn(id)) hideBtn(id).hidden = false;
+    btn.addEventListener("click", function(){
+      var box = sheet.querySelector('.ex[data-ex="'+id+'"]');
+      if(!load("snap:"+id)) save("snap:"+id, JSON.stringify(takeSnap(box)));
+      checkBox(box, true);
+      var v = box.querySelector('[data-verdict="'+id+'"]');
+      v.textContent = "answers shown";
+      v.className = "verdict";
+      if(hideBtn(id)) hideBtn(id).hidden = false;
+      updateScore();
+    });
+  });
+
+  sheet.querySelectorAll("[data-hide]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var id = btn.getAttribute("data-hide");
+      var box = sheet.querySelector('.ex[data-ex="'+id+'"]');
+      var s = null; try{ s = JSON.parse(load("snap:"+id) || "null"); }catch(e){}
+      if(!s){ s = takeSnap(box); Object.keys(s.i).forEach(function(k){ s.i[k]=""; }); Object.keys(s.tf).forEach(function(k){ s.tf[k]=null; }); Object.keys(s.r).forEach(function(k){ s.r[k]=null; }); }
+      putSnap(box, s);
+      unsave("snap:"+id);
+      var v = box.querySelector('[data-verdict="'+id+'"]');
+      v.textContent = ""; v.className = "verdict";
+      btn.hidden = true;
+      updateScore();
+    });
+  });
+
+  function counter(taId, outId, lo, hi){
+    var ta = document.getElementById(taId), out = document.getElementById(outId);
+    if(!ta || !out) return;
+    function count(){
+      var w = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0;
+      out.textContent = w + (w===1 ? " word" : " words") + (w>=lo && w<=hi ? " — good length" : "");
+      out.className = "verdict" + (w>=lo && w<=hi ? " good" : "");
+    }
+    ta.addEventListener("input", count);
+    count();
+  }
+  counter("writing","wcount",70,95);
+  counter("writing2","wcount2",80,100);
+
+  updateScore();
+})();
+</script>
+
+<script>
+/* word bank: drag a tile onto a box, or tap a tile then tap a box; typing works too */
+(function(){
+  document.querySelectorAll(".dnd").forEach(function(box){
+    var tiles=[].slice.call(box.querySelectorAll(".tile")), slots=[].slice.call(box.querySelectorAll("input.drop")), picked=null;
+    function refresh(){
+      var used=slots.map(function(s){return s.value.trim().toLowerCase();});
+      tiles.forEach(function(t){ t.classList.toggle("used", used.indexOf(t.dataset.w.toLowerCase())!==-1); });
+      if(picked && picked.classList.contains("used")) pick(null);
+    }
+    function pick(t){ picked=t; tiles.forEach(function(x){x.classList.toggle("picked", x===t);}); box.classList.toggle("picking", !!t); }
+    function fill(s,w){
+      if(s.readOnly) return;
+      s.value=w; s.classList.remove("ok","bad");
+      s.dispatchEvent(new Event("input",{bubbles:true})); s.dispatchEvent(new Event("change",{bubbles:true}));
+      refresh();
+    }
+    tiles.forEach(function(t){
+      t.addEventListener("dragstart",function(e){ e.dataTransfer.setData("text/plain",t.dataset.w); e.dataTransfer.effectAllowed="copy"; });
+      t.addEventListener("click",function(){ if(t.classList.contains("used")) return; pick(picked===t?null:t); });
+      t.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); t.click(); } });
+    });
+    slots.forEach(function(s){
+      s.addEventListener("dragover",function(e){ e.preventDefault(); s.classList.add("over"); });
+      s.addEventListener("dragleave",function(){ s.classList.remove("over"); });
+      s.addEventListener("drop",function(e){ e.preventDefault(); s.classList.remove("over"); var w=e.dataTransfer.getData("text/plain"); if(w) fill(s,w); });
+      s.addEventListener("click",function(){ if(picked){ fill(s,picked.dataset.w); pick(null); } });
+      s.addEventListener("input",refresh);
+    });
+    refresh(); setInterval(refresh,1000);
+  });
+})();
+</script>
+<script>
+/* Warm-up A: one-question-at-a-time vocabulary quiz (20 words). Score is sent to the teacher page. */
+(function(){
+  var box=document.getElementById('wq'), raw=document.getElementById('wq-data'); if(!box||!raw) return;
+  var Q=JSON.parse(raw.textContent);
+  function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  var order, i, score, wrong;
+  function start(){ order=shuffle(Q); i=0; score=0; wrong=[]; draw(); }
+  function draw(){
+    if(i>=order.length) return finish();
+    var q=order[i], others=shuffle(Q.filter(function(x){return x.w!==q.w;})).slice(0,3), prompt, right, opts;
+    if(q.t==='en2uk'){ prompt='What does <b>'+esc(q.w)+'</b> mean?'; right=q.uk; opts=shuffle([q.uk].concat(others.map(function(x){return x.uk;}))); }
+    else if(q.t==='uk2en'){ prompt='How do you say <b>«'+esc(q.uk)+'»</b> in English?'; right=q.w; opts=shuffle([q.w].concat(others.map(function(x){return x.w;}))); }
+    else { prompt='Fill the gap: <i>'+esc(q.s).replace('___','<span class="wq-gap">_____</span>')+'</i>'; right=q.w; opts=shuffle([q.w].concat(others.map(function(x){return x.w;}))); }
+    box.innerHTML='<div class="wq-top"><span>Question '+(i+1)+' of '+order.length+'</span><span>Score: '+score+'</span></div>'
+      +'<div class="wq-bar"><i style="width:'+(i/order.length*100)+'%"></i></div>'
+      +'<p class="wq-q">'+prompt+'</p><div class="wq-opts">'+opts.map(function(o){return '<button type="button" class="wq-opt" data-o="'+esc(o)+'">'+esc(o)+'</button>';}).join('')+'</div>'
+      +'<div class="wq-foot"><span class="wq-msg"></span><button type="button" class="btn wq-next" hidden>Next →</button></div>';
+    var done=false;
+    box.querySelector('.wq-opts').onclick=function(e){
+      var b=e.target.closest('.wq-opt'); if(!b||done) return; done=true;
+      var ok=b.getAttribute('data-o')===right;
+      if(ok) score++; else wrong.push(q);
+      box.querySelectorAll('.wq-opt').forEach(function(x){ x.disabled=true; if(x.getAttribute('data-o')===right) x.classList.add('ok'); else if(x===b) x.classList.add('bad'); });
+      box.querySelector('.wq-msg').innerHTML= ok ? '✓ Correct!' : '✗ It\'s <b>'+esc(q.w)+'</b> — '+esc(q.uk);
+      var n=box.querySelector('.wq-next'); n.hidden=false; n.textContent = i+1<order.length ? 'Next →' : 'See my score'; n.focus();
+      n.onclick=function(){ i++; draw(); };
+    };
+  }
+  function finish(){
+    try{ if(window.EW && EW.push) EW.push('quiz',{area:'Lesson 15 · warm-up quiz', score:score, total:order.length}); }catch(e){}
+    var msg = score===order.length ? 'Perfect — you remember everything! 🏆' : score>=order.length*0.75 ? 'Great memory! Look at the words you missed:' : 'Not bad — these words need another look:';
+    box.innerHTML='<div class="wq-end"><div class="wq-score">'+score+' / '+order.length+'</div><p>'+msg+'</p>'
+      +(wrong.length?'<ul class="wq-miss">'+wrong.map(function(q){return '<li><b>'+esc(q.w)+'</b> — '+esc(q.uk)+'</li>';}).join('')+'</ul>':'')
+      +'<button type="button" class="btn wq-again">Try again</button></div>';
+    box.querySelector('.wq-again').onclick=start;
+  }
+  start();
+})();
+</script>
+<script>
+/* Lesson 20 widgets: conditionals quiz, escape room, rules wheel */
+(function(){
+  function esc(s){ return String(s); }
+  function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  function store(k,v){ try{ if(window.EW && EW.set) EW.set(k,v); else localStorage.setItem('ew-l16x:'+k, JSON.stringify(v)); }catch(e){} }
+  function load(k,d){ try{ if(window.EW && EW.get) return EW.get(k,d); var v=localStorage.getItem('ew-l16x:'+k); return v?JSON.parse(v):d; }catch(e){ return d; } }
+
+  /* ---------- Grammar quick quiz ---------- */
+  var gq=document.getElementById('gq'), gqRaw=document.getElementById('gq-data');
+  if(gq && gqRaw){
+    var G=JSON.parse(gqRaw.textContent), gi, gs, gorder;
+    function gqStart(){ gorder=shuffle(G); gi=0; gs=0; gqDraw(); }
+    function gqDraw(){
+      if(gi>=gorder.length){
+        try{ if(window.EW && EW.push) EW.push('quiz',{area:'Lesson 20 · conditionals warm-up', score:gs, total:gorder.length}); }catch(e){}
+        gq.innerHTML='<div class="wq-end"><div class="wq-score">'+gs+' / '+gorder.length+'</div><p>'+(gs/gorder.length>=0.8?'Excellent — you remember almost everything!':(gs/gorder.length>=0.6?'Not bad! Check the rules for the questions you missed.':'Let\'s look at the Grammar tab together — a little review will help.'))+'</p><button type="button" class="btn gq-again">Try again</button></div>';
+        gq.querySelector('.gq-again').onclick=gqStart; return;
+      }
+      var q=gorder[gi], opts=shuffle(q.o);
+      gq.innerHTML='<div class="wq-top"><span>Question '+(gi+1)+' of '+gorder.length+'</span><span>Score: '+gs+'</span></div>'
+        +'<div class="wq-bar"><i style="width:'+(gi/gorder.length*100)+'%"></i></div>'
+        +'<p class="wq-q">'+q.q.replace('___','<span class="wq-gap">_____</span>')+'</p><div class="wq-opts">'+opts.map(function(o){return '<button type="button" class="wq-opt" data-o="'+o.replace(/"/g,'&quot;')+'">'+o+'</button>';}).join('')+'</div>'
+        +'<div class="wq-foot"><span class="wq-msg"></span><button type="button" class="btn wq-next" hidden>Next →</button></div>';
+      var done=false;
+      gq.querySelector('.wq-opts').onclick=function(e){
+        var b=e.target.closest('.wq-opt'); if(!b||done) return; done=true;
+        var ok=b.getAttribute('data-o')===q.a; if(ok) gs++;
+        gq.querySelectorAll('.wq-opt').forEach(function(x){ x.disabled=true; if(x.getAttribute('data-o')===q.a) x.classList.add('ok'); else if(x===b) x.classList.add('bad'); });
+        gq.querySelector('.wq-msg').innerHTML=(ok?'✓ ':'✗ ')+q.why;
+        var n=gq.querySelector('.wq-next'); n.hidden=false; n.textContent=gi+1<gorder.length?'Next →':'See my score'; n.onclick=function(){ gi++; gqDraw(); };
+      };
+    }
+    gqStart();
+  }
+
+  /* ---------- Escape room ---------- */
+  var ec=document.getElementById('esc'), eRaw=document.getElementById('esc-data');
+  if(ec && eRaw){
+    var X=JSON.parse(eRaw.textContent), open=load('esc:l20:open',[]), escaped=load('esc:l20:done',false), best=load('esc:l20:best',null);
+    if(!Array.isArray(open)) open=[];
+    var left=X.time, tmr=null, curL=null, step=0, started=false;
+    function fmt(s){ s=Math.max(0,s); return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2); }
+    function tick(){ left--; var t=document.getElementById('esc-t'); if(t){ t.textContent=fmt(left); t.className='esc-timer'+(left<=60?' low':''); } if(left<=0){ clearInterval(tmr); tmr=null; var m=document.getElementById('esc-msg'); if(m) m.textContent='⏰ Time\'s up! But you can keep going — just finish the room.'; } }
+    function startT(){ if(!started && !escaped){ started=true; tmr=setInterval(tick,1000); } }
+    function draw(){
+      var h='<div class="st-img" style="background-image:url('+X.img+')"></div><p class="case-intro">'+X.intro+'</p>'
+        +'<div class="esc-top"><span class="esc-timer" id="esc-t">'+fmt(left)+'</span><div class="code-slots">'+X.code.split('').map(function(d,i){return '<span class="'+(open.indexOf(i)>=0?'got':'')+'">'+(open.indexOf(i)>=0?d:'?')+'</span>';}).join('')+'</div>'
+        +(best?'<span class="muted" style="font-size:13px">Best time: '+fmt(best)+'</span>':'')+'</div><p class="st-hint" id="esc-msg"></p>'
+        +'<div class="places">'+X.locks.map(function(l,i){return '<button type="button" class="btn'+(open.indexOf(i)>=0?' done':'')+(curL===i?' on':'')+'" data-l="'+i+'">'+l.name+(open.indexOf(i)>=0?' 🔓':' 🔒')+'</button>';}).join('')+'</div>'
+        +'<div id="esc-lock"></div>';
+      if(open.length===X.locks.length){
+        h+=escaped?'<div class="esc-win">'+X.win+'</div><p style="text-align:center"><button type="button" class="btn ghost" id="esc-reset">↺ Play again</button></p>'
+          :'<div class="door"><p style="margin:0 0 8px"><b>🚪 The door.</b> Type the 4-digit code:</p><input id="esc-code" maxlength="4" inputmode="numeric" autocomplete="off"/> <button type="button" class="btn" id="esc-go">Open</button><p class="st-hint" id="esc-dmsg"></p></div>';
+      }
+      ec.innerHTML=h;
+      if(curL!==null && open.indexOf(curL)<0) lock(curL);
+      var go=document.getElementById('esc-go');
+      if(go) go.onclick=function(){ var v=document.getElementById('esc-code').value.trim();
+        if(v===X.code){ escaped=true; store('esc:l20:done',true); clearInterval(tmr); var used=X.time-left; if(started && (!best || used<best)){ best=used; store('esc:l20:best',best); } curL=null; draw(); }
+        else document.getElementById('esc-dmsg').textContent='✗ Wrong code. Look at the digits — in order!'; };
+      var rs=document.getElementById('esc-reset');
+      if(rs) rs.onclick=function(){ open=[]; escaped=false; store('esc:l20:open',open); store('esc:l20:done',false); left=X.time; started=false; clearInterval(tmr); curL=null; draw(); };
+    }
+    function lock(i){
+      var L=X.locks[i], q=L.qs[step], box=document.getElementById('esc-lock');
+      box.innerHTML='<div class="place"><p style="margin:0 0 8px">'+L.text+'</p><p class="st-q">🔒 Question '+(step+1)+' of '+L.qs.length+': '+q.q.replace('___','<span class="wq-gap">_____</span>')+'</p><div class="st-opts">'
+        +shuffle(q.o).map(function(o){return '<button type="button" class="wq-opt st-o" data-o="'+o.replace(/"/g,'&quot;')+'">'+o+'</button>';}).join('')+'</div><p class="st-hint"></p></div>';
+      box.querySelector('.st-opts').onclick=function(e){
+        var b=e.target.closest('.st-o'); if(!b||b.disabled) return; startT();
+        if(b.getAttribute('data-o')===q.a){
+          if(step+1<L.qs.length){ step++; lock(i); }
+          else { open.push(i); store('esc:l20:open',open); step=0; curL=null; draw(); document.getElementById('esc-msg').textContent='🔓 Lock open! Digit '+(i+1)+' is '+X.code[i]+'.'; }
+        } else { b.classList.add('bad'); b.disabled=true; if(started && !escaped){ left=Math.max(0,left-30); } box.querySelector('.st-hint').textContent='✗ −30 seconds. Hint: '+q.h; }
+      };
+    }
+    ec.addEventListener('click',function(e){ var b=e.target.closest('[data-l]'); if(b){ var i=+b.getAttribute('data-l'); if(open.indexOf(i)>=0) return; curL=i; step=0; startT(); draw(); } });
+    draw();
+  }
+
+  /* ---------- What-If wheel ---------- */
+  var wq=document.getElementById('wheel-q'), wRaw=document.getElementById('wheel-data'), spin=document.getElementById('wheel-spin'), wt=document.getElementById('wheel-t');
+  if(wq && wRaw && spin){
+    var W=JSON.parse(wRaw.textContent), deck=shuffle(W), timer=null;
+    spin.onclick=function(){
+      if(!deck.length) deck=shuffle(W);
+      clearInterval(timer); spin.disabled=true; var k=0, final=deck.pop();
+      var roll=setInterval(function(){ wq.textContent=W[Math.floor(Math.random()*W.length)]; wq.classList.add('rolling'); if(++k>14){ clearInterval(roll); wq.classList.remove('rolling'); wq.textContent=final; spin.disabled=false; start(); } },70);
+    };
+    function start(){ var s=60; wt.textContent=s; wt.className='wheel-t'; timer=setInterval(function(){ s--; wt.textContent=s; if(s<=15) wt.className='wheel-t low'; if(s<=0){ clearInterval(timer); wt.textContent='⏰'; } },1000); }
+    document.querySelectorAll('.wheel-score .pt').forEach(function(b){ b.onclick=function(){ b.textContent=String(+b.textContent+1); }; b.oncontextmenu=function(e){ e.preventDefault(); b.textContent=String(Math.max(0,+b.textContent-1)); }; });
+  }
+})();
+</script>
+<script src="../assets/store.js?v=7"></script>
+<script src="../assets/wordgrab.js?v=7"></script>
+<script src="../assets/lesson-sync.js?v=7" data-lesson="lesson-20"></script>
+</body>
+</html>
