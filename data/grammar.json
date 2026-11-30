@@ -7115,7 +7115,8 @@
     "level": "B1",
     "summary": "Words that work like if (unless, as long as, in case, when) and the 'allowed exceptions': will after if for requests, imperatives, might/can, if + Present Perfect, mixed conditionals.",
     "lessons": [
-      "lesson-20"
+      "lesson-20",
+      "lesson-21"
     ],
     "rules": [
       {
@@ -7284,6 +7285,124 @@
         ],
         "answer": 0,
         "why": "Unless you hurry = if you don't hurry."
+      }
+    ]
+  },
+  {
+    "id": "would-rather",
+    "group": "Sentences",
+    "title": "would rather · opinions",
+    "uk": "would rather; як погодитися й заперечити",
+    "level": "A2+",
+    "summary": "I'd rather + verb (without to) for choices; I'd rather A than B; phrases to agree, partly agree and disagree.",
+    "lessons": [
+      "lesson-21"
+    ],
+    "rules": [
+      {
+        "name": "would rather",
+        "form": "I'd rather + V · I'd rather A than B · I'd rather not + V",
+        "when": "Choosing between things in a situation.",
+        "examples": [
+          {
+            "en": "I'd rather walk than take the bus.",
+            "uk": "Я б краще пройшовся, ніж їхати автобусом."
+          }
+        ]
+      },
+      {
+        "name": "Agree / disagree",
+        "form": "I totally agree · I see your point, but… · I completely disagree",
+        "when": "Opinion + reason + example.",
+        "examples": [
+          {
+            "en": "I see your point, but I think VAR makes football fairer.",
+            "uk": "Я розумію твою думку, але вважаю, що VAR робить футбол чеснішим."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I'd rather to stay",
+        "right": "I'd rather stay",
+        "note": "no to"
+      },
+      {
+        "wrong": "I am agree",
+        "right": "I agree",
+        "note": "agree is a verb"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "I'd rather ___ at home tonight.",
+        "options": [
+          "stay",
+          "to stay",
+          "staying"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "I'd rather walk ___ take the bus.",
+        "options": [
+          "than",
+          "to",
+          "that"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "___ you rather live in London or in Paris?",
+        "options": [
+          "Would",
+          "Do",
+          "Will"
+        ],
+        "answer": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "I'd rather ___ at home tonight.",
+        "options": [
+          "stay",
+          "to stay",
+          "staying"
+        ],
+        "answer": 0,
+        "why": "would rather + verb without to."
+      },
+      {
+        "q": "I'd rather walk ___ take the bus.",
+        "options": [
+          "than",
+          "to",
+          "that"
+        ],
+        "answer": 0,
+        "why": "would rather A than B."
+      },
+      {
+        "q": "___ you rather live in London or in Paris?",
+        "options": [
+          "Would",
+          "Do",
+          "Will"
+        ],
+        "answer": 0,
+        "why": "Would you rather…?"
+      },
+      {
+        "q": "She'd rather ___ about it.",
+        "options": [
+          "not talk",
+          "don't talk",
+          "not to talk"
+        ],
+        "answer": 0,
+        "why": "Negative: would rather not + verb."
       }
     ]
   }

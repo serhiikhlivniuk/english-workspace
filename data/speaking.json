@@ -1,5 +1,44 @@
 [
   {
+    "id": "sp-21",
+    "lesson": "lesson-21",
+    "title": "Would you rather? & Hot takes",
+    "minutes": 30,
+    "level": "A2+ → B1",
+    "goal": "Make choices and explain them; give an opinion with reasons and an example; agree and disagree politely.",
+    "grammar": [
+      "would-rather",
+      "conditionals-exceptions"
+    ],
+    "warmup": [
+      "Would you rather play for Real Madrid and sit on the bench, or be the captain of a small club?",
+      "Would you rather travel to the past or to the future?",
+      "Would you rather live in a big city or a small village?"
+    ],
+    "main": {
+      "task": "Half the time: impossible choices (1 minute each, then ask the teacher). Half the time: hot takes — agree or disagree, defend your opinion for one minute while the teacher argues back.",
+      "howto": "Opinion + reason + example. I'd rather… because… · I see your point, but… · For example…",
+      "prompts": [
+        "VAR has made football worse.",
+        "Homework should be banned.",
+        "Footballers earn too much money."
+      ]
+    },
+    "phrases": [
+      "I'd rather… than…",
+      "It's a tough one, but…",
+      "I totally agree.",
+      "I see your point, but…",
+      "That's a fair point, but…",
+      "For example…"
+    ],
+    "followup": [
+      "Which hot take was the hardest to defend?",
+      "Did anything change your mind today?"
+    ],
+    "teacher": "Keep corrections for the end. In the debate, push back for real so he has to give a second reason. Score a point when he gives two reasons and an example."
+  },
+  {
     "id": "sp-20",
     "lesson": "lesson-20",
     "title": "Rules talk",

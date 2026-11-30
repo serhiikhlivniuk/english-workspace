@@ -1,5 +1,35 @@
 [
   {
+    "id": "hw-21",
+    "lesson": "lesson-21",
+    "title": "Homework after Lesson 21",
+    "assigned": "2026-11-30",
+    "due": "2026-12-04",
+    "note": "The main task is Exercise 6 — My hot take.",
+    "items": [
+      {
+        "id": "hw-21-1",
+        "text": "Exercise 6: My hot take — 80–100 words, two reasons, one example, answer one argument against you.",
+        "type": "writing",
+        "auto": "lesson-21",
+        "only": [
+          "7"
+        ]
+      },
+      {
+        "id": "hw-21-2",
+        "text": "Lesson 20: finish the exercises we didn't do in class.",
+        "type": "grammar",
+        "auto": "lesson-20"
+      },
+      {
+        "id": "hw-21-3",
+        "text": "Run the word quiz on the Home page once and learn the 8 new words from Lesson 21.",
+        "type": "vocab"
+      }
+    ]
+  },
+  {
     "id": "hw-20",
     "lesson": "lesson-20",
     "title": "Homework after Lesson 20",

@@ -3591,5 +3591,93 @@
     "tags": [
       "rules"
     ]
+  },
+  {
+    "word": "point of view",
+    "pos": "noun",
+    "def": "what you think about something; your opinion",
+    "uk": "точка зору",
+    "example": "From my point of view, VAR is a good idea.",
+    "lesson": "lesson-21",
+    "tags": [
+      "opinions"
+    ]
+  },
+  {
+    "word": "convince",
+    "pos": "verb",
+    "def": "to make someone believe that something is true",
+    "uk": "переконати",
+    "example": "You didn't convince me — I still think Messi is better.",
+    "lesson": "lesson-21",
+    "tags": [
+      "opinions"
+    ]
+  },
+  {
+    "word": "overrated",
+    "pos": "adjective",
+    "def": "thought to be better than it really is",
+    "uk": "переоцінений",
+    "example": "I think this player is overrated.",
+    "lesson": "lesson-21",
+    "tags": [
+      "opinions"
+    ]
+  },
+  {
+    "word": "dilemma",
+    "pos": "noun",
+    "def": "a difficult choice between two things",
+    "uk": "дилема, складний вибір",
+    "example": "Real Madrid bench or small-club captain? That's a real dilemma.",
+    "lesson": "lesson-21",
+    "tags": [
+      "opinions"
+    ]
+  },
+  {
+    "word": "on the other hand",
+    "pos": "phrase",
+    "def": "used to give the opposite side of an argument",
+    "uk": "з іншого боку",
+    "example": "On the one hand it's fun; on the other hand it's expensive.",
+    "lesson": "lesson-21",
+    "tags": [
+      "opinions"
+    ]
+  },
+  {
+    "word": "fair point",
+    "pos": "phrase",
+    "def": "a good argument that you accept",
+    "uk": "слушне зауваження",
+    "example": "That's a fair point, but I still disagree.",
+    "lesson": "lesson-21",
+    "tags": [
+      "opinions"
+    ]
+  },
+  {
+    "word": "ban",
+    "pos": "verb",
+    "def": "to officially say that something is not allowed",
+    "uk": "заборонити",
+    "example": "Phones should be banned at school.",
+    "lesson": "lesson-21",
+    "tags": [
+      "opinions"
+    ]
+  },
+  {
+    "word": "earn",
+    "pos": "verb",
+    "def": "to get money for your work",
+    "uk": "заробляти",
+    "example": "Footballers earn too much money.",
+    "lesson": "lesson-21",
+    "tags": [
+      "opinions"
+    ]
   }
 ]

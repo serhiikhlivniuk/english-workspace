@@ -389,5 +389,26 @@
       "Speaking wheel: rules"
     ],
     "vocabCount": 8
+  },
+  {
+    "id": "lesson-21",
+    "number": 21,
+    "title": "Would You Rather? & Hot Takes",
+    "titleUk": "Розмовний урок: would rather, як погодитися і заперечити",
+    "date": "2026-11-30",
+    "time": "17:30",
+    "level": "A2+ → B1",
+    "duration": "60 min",
+    "file": "lessons/lesson-21.html",
+    "summary": "A speaking lesson. Twenty flashcards — make a sentence with each word (10 random words from all lessons + 10 from Lessons 19–20), a three-minute review of unless / as long as / in case, the locker-room escape room from Lesson 20, would rather, impossible choices (Would you rather…?) and a debate game with hot takes.",
+    "topics": [
+      "Flashcards: make a sentence",
+      "Review: unless · as long as · in case",
+      "Escape room: the locker room",
+      "would rather",
+      "Speaking game: Would you rather…?",
+      "Debate: hot takes — agree and disagree"
+    ],
+    "vocabCount": 8
   }
 ]
