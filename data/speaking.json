@@ -1,5 +1,41 @@
 [
   {
+    "id": "sp-22",
+    "lesson": "lesson-22",
+    "title": "Press conference",
+    "minutes": 20,
+    "level": "A2+ → B1",
+    "goal": "Answer questions for one minute, then report the question and your answer in reported speech.",
+    "grammar": [
+      "reported-speech"
+    ],
+    "warmup": [
+      "Would you like a robot at home? What would it do?",
+      "What did you do last weekend?",
+      "Who is your favourite player at the moment?"
+    ],
+    "main": {
+      "task": "The teacher is the journalist: answer a card for one minute, then report it — You asked me… I said that… Then swap roles. Finish with the Breaking news! speed game.",
+      "howto": "am → was · will → would · can → could · I → he",
+      "prompts": [
+        "What will you do in the winter holidays?",
+        "What do you want to be in the future?",
+        "Which team will win the Premier League this season?"
+      ]
+    },
+    "phrases": [
+      "You asked me…",
+      "I said that I was…",
+      "I told you that I would…",
+      "He said that…"
+    ],
+    "followup": [
+      "What did Grace Brown say about Abi?",
+      "Would you like a robot companion?"
+    ],
+    "teacher": "Let him answer freely first; correct the reporting, not the answer. Typical slips: said me, is instead of was, will instead of would."
+  },
+  {
     "id": "sp-21",
     "lesson": "lesson-21",
     "title": "Would you rather? & Hot takes",

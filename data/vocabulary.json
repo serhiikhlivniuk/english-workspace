@@ -3679,5 +3679,82 @@
     "tags": [
       "opinions"
     ]
+  },
+  {
+    "word": "reporter",
+    "pos": "noun",
+    "def": "a person who collects and writes news",
+    "uk": "репортер",
+    "example": "Today you're a reporter.",
+    "lesson": "lesson-22",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "word": "companion",
+    "pos": "noun",
+    "def": "a person or animal you spend time with",
+    "uk": "компаньйон, товариш",
+    "example": "Abi is a robot companion.",
+    "lesson": "lesson-22",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "word": "lonely",
+    "pos": "adjective",
+    "def": "sad because you are alone",
+    "uk": "самотній",
+    "example": "Robots can help people feel less lonely.",
+    "lesson": "lesson-22",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "word": "humanoid",
+    "pos": "adjective",
+    "def": "looking and behaving like a human",
+    "uk": "людиноподібний",
+    "example": "Humanoid robots can wash dishes.",
+    "lesson": "lesson-22",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "word": "sassy",
+    "pos": "adjective",
+    "def": "bold, confident and a bit cheeky",
+    "uk": "зухвалий, дотепний",
+    "example": "Grace says Abi is very sassy.",
+    "lesson": "lesson-22",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "word": "be taken aback",
+    "pos": "phrase",
+    "def": "to be very surprised by something",
+    "uk": "бути враженим, заскоченим",
+    "example": "People are taken aback when Abi speaks.",
+    "lesson": "lesson-22",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "word": "expressive",
+    "pos": "adjective",
+    "def": "showing what someone thinks or feels",
+    "uk": "виразний",
+    "example": "Abi has large, expressive eyes.",
+    "lesson": "lesson-22",
+    "tags": [
+      "news"
+    ]
   }
 ]

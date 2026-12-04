@@ -410,5 +410,26 @@
       "Debate: hot takes — agree and disagree"
     ],
     "vocabCount": 8
+  },
+  {
+    "id": "lesson-22",
+    "number": 22,
+    "title": "Breaking News",
+    "titleUk": "Непряма мова (reported speech); say і tell",
+    "date": "2026-12-04",
+    "time": "17:00",
+    "level": "A2+ → B1",
+    "duration": "60 min",
+    "file": "lessons/lesson-22.html",
+    "summary": "Ten word cards (a tick counts towards learning the word), a quick grammar check, then reported speech: say or tell, tenses one step back, reporting the coach's press conference. A BBC 6 Minute English video about Abi, a robot companion, with true/false and reporting tasks, and two speaking games: a press conference and Breaking news!",
+    "topics": [
+      "Word cards: make a sentence",
+      "Reported speech: one step back",
+      "say vs tell",
+      "Video: Would you like a robot companion? (BBC)",
+      "Press conference: answer and report",
+      "Reported questions (extra)"
+    ],
+    "vocabCount": 8
   }
 ]

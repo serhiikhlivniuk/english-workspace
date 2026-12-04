@@ -7405,5 +7405,149 @@
         "why": "Negative: would rather not + verb."
       }
     ]
+  },
+  {
+    "id": "reported-speech",
+    "group": "Sentences",
+    "title": "Reported speech",
+    "uk": "Непряма мова",
+    "level": "B1",
+    "summary": "Reporting what someone said: tenses go one step back (is → was, will → would, can → could), pronouns and time words change; say vs tell; reported questions with if and normal word order.",
+    "lessons": [
+      "lesson-22"
+    ],
+    "rules": [
+      {
+        "name": "One step back",
+        "form": "am/is → was · Present → Past · will → would · can → could",
+        "when": "After said / told in the past.",
+        "examples": [
+          {
+            "en": "“I'm tired.” → He said he was tired.",
+            "uk": "«Я втомився». → Він сказав, що втомився."
+          }
+        ]
+      },
+      {
+        "name": "say vs tell",
+        "form": "say (that)… · tell + person (that)…",
+        "when": "tell always needs a person.",
+        "examples": [
+          {
+            "en": "He told me that he was late.",
+            "uk": "Він сказав мені, що запізнюється."
+          }
+        ]
+      },
+      {
+        "name": "Reported questions",
+        "form": "asked + if / question word + normal word order",
+        "when": "No do/does, no question order.",
+        "examples": [
+          {
+            "en": "She asked me where I lived.",
+            "uk": "Вона спитала, де я живу."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "He said me…",
+        "right": "He told me…",
+        "note": "tell + person"
+      },
+      {
+        "wrong": "She said she is tired.",
+        "right": "She said she was tired.",
+        "note": "one step back"
+      },
+      {
+        "wrong": "He asked where do I live.",
+        "right": "He asked where I lived.",
+        "note": "normal word order"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "“I'm tired.” → He said he ___ tired.",
+        "options": [
+          "was",
+          "is",
+          "has been"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "“We will win.” → They said they ___ win.",
+        "options": [
+          "would",
+          "will",
+          "can"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "He ___ me that he was late.",
+        "options": [
+          "told",
+          "said",
+          "say"
+        ],
+        "answer": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "“I'm tired.” → He said he ___ tired.",
+        "options": [
+          "was",
+          "is",
+          "has been"
+        ],
+        "answer": 0,
+        "why": "am/is → was."
+      },
+      {
+        "q": "“We will win.” → They said they ___ win.",
+        "options": [
+          "would",
+          "will",
+          "can"
+        ],
+        "answer": 0,
+        "why": "will → would."
+      },
+      {
+        "q": "He ___ me that he was late.",
+        "options": [
+          "told",
+          "said",
+          "say"
+        ],
+        "answer": 0,
+        "why": "tell + person."
+      },
+      {
+        "q": "“Do you like pizza?” → She asked me ___ I liked pizza.",
+        "options": [
+          "if",
+          "do",
+          "that"
+        ],
+        "answer": 0,
+        "why": "yes/no question → if."
+      },
+      {
+        "q": "“I can swim.” → She said she ___ swim.",
+        "options": [
+          "could",
+          "can",
+          "would can"
+        ],
+        "answer": 0,
+        "why": "can → could."
+      }
+    ]
   }
 ]
