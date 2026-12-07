@@ -3756,5 +3756,104 @@
     "tags": [
       "news"
     ]
+  },
+  {
+    "word": "underdog",
+    "pos": "noun",
+    "def": "the person or team that seems least likely to win",
+    "uk": "аутсайдер, «темна конячка»",
+    "example": "We all love an underdog story.",
+    "lesson": "lesson-23",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "word": "top dog",
+    "pos": "noun",
+    "def": "informal: the most successful or powerful person or team",
+    "uk": "лідер, фаворит",
+    "example": "Top dogs feel a lot of pressure.",
+    "lesson": "lesson-23",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "word": "choke",
+    "pos": "verb",
+    "def": "to play worse than usual because of pressure",
+    "uk": "«розгубитися» під тиском, не впоратися",
+    "example": "The favourites choked in the final.",
+    "lesson": "lesson-23",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "word": "underperform",
+    "pos": "verb",
+    "def": "to do worse than expected",
+    "uk": "виступати гірше, ніж очікували",
+    "example": "Big clubs sometimes underperform against small teams.",
+    "lesson": "lesson-23",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "word": "look down your nose at",
+    "pos": "phrase",
+    "def": "to think you are better than someone",
+    "uk": "дивитися зверхньо",
+    "example": "Some clubs look down their noses at Luton.",
+    "lesson": "lesson-23",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "word": "can't stand",
+    "pos": "phrase",
+    "def": "to hate something very much",
+    "uk": "терпіти не можу",
+    "example": "I can't stand waiting in queues.",
+    "lesson": "lesson-23",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "word": "be into",
+    "pos": "phrase",
+    "def": "informal: to like something a lot",
+    "uk": "захоплюватися",
+    "example": "I'm really into photography.",
+    "lesson": "lesson-23",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "word": "drive someone crazy",
+    "pos": "phrase",
+    "def": "to make someone very annoyed",
+    "uk": "доводити до сказу",
+    "example": "People talking during a film drive me crazy.",
+    "lesson": "lesson-23",
+    "tags": [
+      "hobbies"
+    ]
+  },
+  {
+    "word": "badly",
+    "pos": "adverb",
+    "def": "very seriously; or in a bad way",
+    "uk": "сильно, серйозно; погано",
+    "example": "The referee stops the game if a player is badly hurt.",
+    "lesson": "lesson-20",
+    "tags": [
+      "my words"
+    ]
   }
 ]

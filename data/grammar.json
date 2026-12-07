@@ -7414,7 +7414,8 @@
     "level": "B1",
     "summary": "Reporting what someone said: tenses go one step back (is → was, will → would, can → could), pronouns and time words change; say vs tell; reported questions with if and normal word order.",
     "lessons": [
-      "lesson-22"
+      "lesson-22",
+      "lesson-23"
     ],
     "rules": [
       {
@@ -7547,6 +7548,171 @@
         ],
         "answer": 0,
         "why": "can → could."
+      }
+    ]
+  },
+  {
+    "id": "gerund-infinitive",
+    "group": "Sentences",
+    "title": "-ing or to (gerund / infinitive)",
+    "uk": "Герундій чи інфінітив",
+    "level": "B1",
+    "summary": "enjoy / mind / finish / can't stand + -ing; want / hope / decide / plan + to; like / love / hate / start + both; stop / remember / try change meaning; -ing after prepositions and as a subject.",
+    "lessons": [
+      "lesson-23"
+    ],
+    "rules": [
+      {
+        "name": "+ -ing",
+        "form": "enjoy, mind, finish, avoid, practise, keep, can't stand",
+        "when": "Often about activities you do.",
+        "examples": [
+          {
+            "en": "I enjoy playing chess.",
+            "uk": "Мені подобається грати в шахи."
+          }
+        ]
+      },
+      {
+        "name": "+ to",
+        "form": "want, hope, decide, plan, learn, need, would like",
+        "when": "Often about plans and wishes.",
+        "examples": [
+          {
+            "en": "I want to play for a big club.",
+            "uk": "Я хочу грати за великий клуб."
+          }
+        ]
+      },
+      {
+        "name": "Meaning changes",
+        "form": "stop / remember / try + -ing vs + to",
+        "when": "stop eating = quit; stop to eat = stop in order to eat.",
+        "examples": [
+          {
+            "en": "Remember to turn off the lights.",
+            "uk": "Не забудь вимкнути світло."
+          }
+        ]
+      },
+      {
+        "name": "After prepositions",
+        "form": "good at / interested in / instead of + -ing",
+        "when": "Always -ing.",
+        "examples": [
+          {
+            "en": "I'm good at drawing.",
+            "uk": "Я добре малюю."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I enjoy to play.",
+        "right": "I enjoy playing.",
+        "note": "enjoy + -ing"
+      },
+      {
+        "wrong": "I want going.",
+        "right": "I want to go.",
+        "note": "want + to"
+      },
+      {
+        "wrong": "good at draw",
+        "right": "good at drawing",
+        "note": "preposition + -ing"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "I enjoy ___ chess.",
+        "options": [
+          "playing",
+          "to play",
+          "play"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "I want ___ a new phone.",
+        "options": [
+          "to buy",
+          "buying",
+          "buy"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "I stopped ___ sweets — they're bad for me.",
+        "options": [
+          "eating",
+          "to eat",
+          "eat"
+        ],
+        "answer": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "I enjoy ___ chess.",
+        "options": [
+          "playing",
+          "to play",
+          "play"
+        ],
+        "answer": 0,
+        "why": "enjoy + -ing."
+      },
+      {
+        "q": "I want ___ a new phone.",
+        "options": [
+          "to buy",
+          "buying",
+          "buy"
+        ],
+        "answer": 0,
+        "why": "want + to."
+      },
+      {
+        "q": "I stopped ___ sweets — they're bad for me.",
+        "options": [
+          "eating",
+          "to eat",
+          "eat"
+        ],
+        "answer": 0,
+        "why": "stop + -ing = quit."
+      },
+      {
+        "q": "Remember ___ your boots tomorrow!",
+        "options": [
+          "to bring",
+          "bringing",
+          "bring"
+        ],
+        "answer": 0,
+        "why": "remember + to = don't forget."
+      },
+      {
+        "q": "I'm good at ___.",
+        "options": [
+          "drawing",
+          "to draw",
+          "draw"
+        ],
+        "answer": 0,
+        "why": "after a preposition → -ing."
+      },
+      {
+        "q": "___ is good for your health.",
+        "options": [
+          "Swimming",
+          "Swim",
+          "To swimming"
+        ],
+        "answer": 0,
+        "why": "-ing as a subject."
       }
     ]
   }

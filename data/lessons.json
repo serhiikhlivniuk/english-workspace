@@ -431,5 +431,27 @@
       "Reported questions (extra)"
     ],
     "vocabCount": 8
+  },
+  {
+    "id": "lesson-23",
+    "number": 23,
+    "title": "Love It or Hate It",
+    "titleUk": "Герундій чи інфінітив: enjoy playing / want to play",
+    "date": "2026-12-07",
+    "time": "17:30",
+    "level": "A2+ → B1",
+    "duration": "60 min",
+    "file": "lessons/lesson-23.html",
+    "summary": "Ten word cards, a reported-speech check, then -ing or to: sort the verbs, choose the form, stop / remember / try, and a 60-second Beat the clock game. A BBC 6 Minute English video about underdogs in football with true/false tasks, and speaking games: Love it · Don't mind · Hate it and Two truths and a lie.",
+    "topics": [
+      "Word cards: make a sentence",
+      "Review: reported speech",
+      "-ing or to?",
+      "stop · remember · try",
+      "Game: Beat the clock",
+      "Video: Why everyone loves the underdog (BBC)",
+      "Speaking: love it or hate it"
+    ],
+    "vocabCount": 8
   }
 ]

@@ -1,5 +1,42 @@
 [
   {
+    "id": "sp-23",
+    "lesson": "lesson-23",
+    "title": "Love it or hate it",
+    "minutes": 20,
+    "level": "A2+ → B1",
+    "goal": "Talk about hobbies, habits and things you can't stand; use -ing and to correctly.",
+    "grammar": [
+      "gerund-infinitive"
+    ],
+    "warmup": [
+      "What do you enjoy doing at the weekend?",
+      "What do you want to try one day?",
+      "What can't you stand?"
+    ],
+    "main": {
+      "task": "Draw a card, choose Love it / Don't mind / Hate it and talk for 45 seconds. Then the teacher answers — guess first. Finish with Two truths and a lie.",
+      "howto": "I enjoy …-ing · I can't stand …-ing · I'd like to… · It drives me crazy!",
+      "prompts": [
+        "waking up early at the weekend",
+        "speaking in front of the class",
+        "trying new food"
+      ]
+    },
+    "phrases": [
+      "I'm really into…",
+      "I don't mind…-ing",
+      "I can't stand…-ing",
+      "It drives me crazy!",
+      "I've always wanted to…"
+    ],
+    "followup": [
+      "Do you support the underdog or the top dog?",
+      "What did you stop doing this year?"
+    ],
+    "teacher": "Listen for 'enjoy to…' and 'want doing…' — correct after each card, not during the 45 seconds."
+  },
+  {
     "id": "sp-22",
     "lesson": "lesson-22",
     "title": "Press conference",
