@@ -3855,5 +3855,159 @@
     "tags": [
       "my words"
     ]
+  },
+  {
+    "word": "header",
+    "pos": "noun",
+    "def": "hitting the ball with your head",
+    "uk": "удар головою",
+    "example": "Eto'o scored with a header.",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "cross",
+    "pos": "noun",
+    "def": "a long pass from the side of the pitch into the box",
+    "uk": "навіс, передача з флангу",
+    "example": "Here comes the cross!",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "through ball",
+    "pos": "noun",
+    "def": "a pass between defenders for a player to run onto",
+    "uk": "передача на хід, вривна передача",
+    "example": "Lovely through ball from Oscar!",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "one-on-one",
+    "pos": "noun",
+    "def": "a chance where only the striker and the keeper are left",
+    "uk": "вихід сам на сам",
+    "example": "He's one-on-one with the keeper!",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "tap-in",
+    "pos": "noun",
+    "def": "a very easy goal from very close",
+    "uk": "добивання з метра, «легкий» гол",
+    "example": "That's a simple tap-in.",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "screamer",
+    "pos": "noun",
+    "def": "informal: a fantastic, powerful shot that goes in",
+    "uk": "гарматний удар, неймовірний гол",
+    "example": "What a screamer from 25 metres!",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "sitter",
+    "pos": "noun",
+    "def": "informal: an easy chance that a player misses",
+    "uk": "«стовідсотковий» момент, який змазали",
+    "example": "He missed a sitter!",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "howler",
+    "pos": "noun",
+    "def": "informal: a terrible, funny mistake",
+    "uk": "грубезна помилка, «ляп»",
+    "example": "The keeper made a howler.",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "nutmeg",
+    "pos": "verb / noun",
+    "def": "to kick the ball between an opponent's legs",
+    "uk": "пробити «між ніг», «шкурка»",
+    "example": "He nutmegged the defender!",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "the woodwork",
+    "pos": "noun",
+    "def": "the posts and the crossbar of the goal",
+    "uk": "каркас воріт (штанга, поперечина)",
+    "example": "His shot hit the woodwork.",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "back of the net",
+    "pos": "phrase",
+    "def": "what commentators say when the ball goes into the goal",
+    "uk": "м'яч у сітці!",
+    "example": "And it's in the back of the net!",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "stoppage time",
+    "pos": "noun",
+    "def": "extra minutes added at the end of a half",
+    "uk": "компенсований час",
+    "example": "They scored in stoppage time.",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "commentator",
+    "pos": "noun",
+    "def": "a person who describes a match live on TV or radio",
+    "uk": "коментатор",
+    "example": "The commentator shouted his name.",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
+  },
+  {
+    "word": "pundit",
+    "pos": "noun",
+    "def": "an expert, often an ex-player, who explains the game on TV",
+    "uk": "експерт, аналітик (на ТБ)",
+    "example": "The pundit explained the replay.",
+    "lesson": "lesson-24",
+    "tags": [
+      "commentary"
+    ]
   }
 ]

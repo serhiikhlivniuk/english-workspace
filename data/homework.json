@@ -1,5 +1,35 @@
 [
   {
+    "id": "hw-24",
+    "lesson": "lesson-24",
+    "title": "Homework after Lesson 24",
+    "assigned": "2026-12-14",
+    "due": "2026-12-18",
+    "note": "The main task is Exercise 9 — Match report.",
+    "items": [
+      {
+        "id": "hw-24-1",
+        "text": "Exercise 9: Match report — 80–100 words with past tenses, one Present Perfect and three new commentary words.",
+        "type": "writing",
+        "auto": "lesson-24",
+        "only": [
+          "10"
+        ]
+      },
+      {
+        "id": "hw-24-2",
+        "text": "Lesson 24: finish the other exercises.",
+        "type": "grammar",
+        "auto": "lesson-24"
+      },
+      {
+        "id": "hw-24-3",
+        "text": "Learn the 14 new football words from Lesson 24 (header, screamer, sitter, nutmeg…).",
+        "type": "vocab"
+      }
+    ]
+  },
+  {
     "id": "hw-23",
     "lesson": "lesson-23",
     "title": "Homework after Lesson 23",

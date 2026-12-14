@@ -453,5 +453,27 @@
       "Speaking: love it or hate it"
     ],
     "vocabCount": 8
+  },
+  {
+    "id": "lesson-24",
+    "number": 24,
+    "title": "Match Day: Be the Commentator",
+    "titleUk": "Футбольний коментар: часи на полі (live / replay / result), британська футбольна лексика",
+    "date": "2026-12-14",
+    "time": "17:30",
+    "level": "A2+ → B1",
+    "duration": "60 min",
+    "file": "lessons/lesson-24.html",
+    "summary": "Ten word cards and an -ing / to check, a reading about football commentators with discussion questions, British football words from Lesson 12 and twelve new commentary words, tenses on the pitch (live = present, replay = past, result = Present Perfect), commentating seven minutes of Chelsea 6–0 Arsenal with the sound off, and post-match interviews in reported speech.",
+    "topics": [
+      "Word cards",
+      "Reading: the voice of the game",
+      "British football English (review)",
+      "New words: header, screamer, sitter, nutmeg…",
+      "Tenses on the pitch: live · replay · result",
+      "Commentary: Chelsea 6–0 Arsenal (muted video)",
+      "Post-match interviews: reported speech"
+    ],
+    "vocabCount": 12
   }
 ]

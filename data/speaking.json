@@ -1,5 +1,44 @@
 [
   {
+    "id": "sp-24",
+    "lesson": "lesson-24",
+    "title": "Be the commentator",
+    "minutes": 25,
+    "level": "A2+ → B1",
+    "goal": "Commentate a real match live in present tenses; explain replays in past tenses; sum up with the Present Perfect.",
+    "grammar": [
+      "five-tenses",
+      "present-perfect-vs-past-simple"
+    ],
+    "warmup": [
+      "Do you prefer watching football with or without the sound?",
+      "What makes a commentator good?",
+      "Which goal would you love to commentate on?"
+    ],
+    "main": {
+      "task": "Watch Chelsea 6–0 Arsenal (first 7 minutes) with the sound off. Andrii = live commentator, teacher = pundit for replays. Then swap.",
+      "howto": "Live: He passes… he's running… he shoots! · Replay: He was running when… · Result: Chelsea have scored twice.",
+      "prompts": [
+        "How did the first goal happen?",
+        "What was the defence doing when the second goal came?",
+        "Who was the best player in these 7 minutes?"
+      ]
+    },
+    "phrases": [
+      "And we're under way!",
+      "Lovely through ball!",
+      "He shoots!",
+      "Back of the net!",
+      "What a screamer!",
+      "Off the woodwork!"
+    ],
+    "followup": [
+      "Report a post-match interview: The captain said that…",
+      "Retell the match to someone who didn't see it."
+    ],
+    "teacher": "Don't stop him during the live part — note mistakes and fix them after the clip. Second play: swap roles so he does the replay analysis in past tenses."
+  },
+  {
     "id": "sp-23",
     "lesson": "lesson-23",
     "title": "Love it or hate it",
