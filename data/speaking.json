@@ -1,5 +1,42 @@
 [
   {
+    "id": "sp-25",
+    "lesson": "lesson-25",
+    "title": "House rules",
+    "minutes": 15,
+    "level": "A2+ → B1",
+    "goal": "Talk about rules, duties and advice at home, at school and in football.",
+    "grammar": [
+      "modals-rules"
+    ],
+    "warmup": [
+      "What do Ukrainian families do on the days after New Year?",
+      "Should players have a Christmas break?",
+      "What's the best present you've ever got?"
+    ],
+    "main": {
+      "task": "Draw a card and talk for 45 seconds using two different rule words, then ask the teacher.",
+      "howto": "I have to… · I don't have to… · We're not allowed to… · You should…",
+      "prompts": [
+        "What are you not allowed to do at school?",
+        "Which rule at home do you think is unfair?",
+        "If you were the head teacher, what rule would you change?"
+      ]
+    },
+    "phrases": [
+      "I have to…",
+      "I don't have to…",
+      "We're not allowed to…",
+      "You should…",
+      "It's a silly rule because…"
+    ],
+    "followup": [
+      "Tell me about your Boxing Day story ending.",
+      "What will you have to do next year?"
+    ],
+    "teacher": "Listen for mustn't vs don't have to and 'Yesterday I must'. Correct after each card."
+  },
+  {
     "id": "sp-24",
     "lesson": "lesson-24",
     "title": "Be the commentator",

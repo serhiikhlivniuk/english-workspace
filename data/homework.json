@@ -1,5 +1,35 @@
 [
   {
+    "id": "hw-25",
+    "lesson": "lesson-25",
+    "title": "Homework after Lesson 25",
+    "assigned": "2026-12-21",
+    "due": "2026-12-25",
+    "note": "The main task is Exercise 8 — The rules of my holidays.",
+    "items": [
+      {
+        "id": "hw-25-1",
+        "text": "Exercise 8: The rules of my holidays — 80–100 words with have to, don't have to, mustn't, should and allowed to.",
+        "type": "writing",
+        "auto": "lesson-25",
+        "only": [
+          "9"
+        ]
+      },
+      {
+        "id": "hw-25-2",
+        "text": "Lesson 25: finish the other exercises and find all four endings of the Boxing Day story.",
+        "type": "grammar",
+        "auto": "lesson-25"
+      },
+      {
+        "id": "hw-25-3",
+        "text": "Learn the new words: your 14 words (windpipe, fuzzy, culprit…) and 6 Boxing Day words.",
+        "type": "vocab"
+      }
+    ]
+  },
+  {
     "id": "hw-24",
     "lesson": "lesson-24",
     "title": "Homework after Lesson 24",

@@ -4009,5 +4009,214 @@
     "tags": [
       "commentary"
     ]
+  },
+  {
+    "word": "windpipe",
+    "pos": "noun",
+    "def": "the tube that takes air from your throat to your lungs",
+    "uk": "трахея, дихальне горло",
+    "example": "Food went down the wrong way — into his windpipe.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "sidewalk",
+    "pos": "noun",
+    "def": "American English for pavement: the path for people next to a road",
+    "uk": "тротуар (амер.; брит. pavement)",
+    "example": "Kids were playing on the sidewalk.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "fuzzy",
+    "pos": "adjective",
+    "def": "1) soft and hairy, like a peach; 2) not clear",
+    "uk": "пухнастий; нечіткий, розмитий",
+    "example": "The photo is a bit fuzzy.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "restraint",
+    "pos": "noun",
+    "def": "calm control of your feelings or actions",
+    "uk": "стриманість, самовладання",
+    "example": "The referee showed great restraint.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "neither",
+    "pos": "determiner / pronoun",
+    "def": "not one and not the other of two",
+    "uk": "жоден (з двох), ні той, ні інший",
+    "example": "Neither team scored. — Neither Max nor I came.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "barely",
+    "pos": "adverb",
+    "def": "only just; almost not",
+    "uk": "ледве, насилу",
+    "example": "I could barely hear him.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "rage",
+    "pos": "noun",
+    "def": "very strong anger",
+    "uk": "лють, сказ",
+    "example": "He shouted in rage.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "culprit",
+    "pos": "noun",
+    "def": "the person who did something wrong",
+    "uk": "винуватець",
+    "example": "The police found the culprit.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "separate",
+    "pos": "adjective / verb",
+    "def": "not together; to divide into parts",
+    "uk": "окремий; розділяти",
+    "example": "We sat in separate rooms. — Separate the eggs.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "suffer",
+    "pos": "verb",
+    "def": "to feel pain or have a bad experience",
+    "uk": "страждати",
+    "example": "He suffers from headaches.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "attention",
+    "pos": "noun",
+    "def": "careful notice or interest",
+    "uk": "увага",
+    "example": "Pay attention, please!",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "shady",
+    "pos": "adjective",
+    "def": "1) protected from the sun; 2) informal: not honest, suspicious",
+    "uk": "тінистий; підозрілий, темний",
+    "example": "That's a shady deal.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "burst",
+    "pos": "verb",
+    "def": "to break open suddenly (burst, burst)",
+    "uk": "лопнути, вибухнути; burst into tears — розплакатися",
+    "example": "The balloon burst.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "couple",
+    "pos": "noun",
+    "def": "two people together; a couple of = two or a few",
+    "uk": "пара; a couple of — кілька",
+    "example": "I'll be back in a couple of minutes.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "Boxing Day",
+    "pos": "noun",
+    "def": "26 December, a public holiday in the UK",
+    "uk": "День подарунків (26 грудня)",
+    "example": "Every team plays on Boxing Day.",
+    "lesson": "lesson-25",
+    "tags": [
+      "boxing day"
+    ]
+  },
+  {
+    "word": "leftovers",
+    "pos": "noun",
+    "def": "food that is not eaten and is kept for later",
+    "uk": "залишки їжі",
+    "example": "We had turkey leftovers for lunch.",
+    "lesson": "lesson-25",
+    "tags": [
+      "boxing day"
+    ]
+  },
+  {
+    "word": "the sales",
+    "pos": "noun",
+    "def": "a time when shops sell things cheaply",
+    "uk": "розпродажі",
+    "example": "People queue for the Boxing Day sales.",
+    "lesson": "lesson-25",
+    "tags": [
+      "boxing day"
+    ]
+  },
+  {
+    "word": "steward",
+    "pos": "noun",
+    "def": "a person who helps and checks fans at a stadium",
+    "uk": "стюард (на стадіоні)",
+    "example": "A steward checked my bag.",
+    "lesson": "lesson-25",
+    "tags": [
+      "boxing day"
+    ]
+  },
+  {
+    "word": "be allowed to",
+    "pos": "phrase",
+    "def": "to have permission to do something",
+    "uk": "мати дозвіл, можна",
+    "example": "Fans aren't allowed to bring bottles.",
+    "lesson": "lesson-25",
+    "tags": [
+      "boxing day"
+    ]
   }
 ]

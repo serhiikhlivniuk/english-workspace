@@ -475,5 +475,27 @@
       "Post-match interviews: reported speech"
     ],
     "vocabCount": 12
+  },
+  {
+    "id": "lesson-25",
+    "number": 25,
+    "title": "Boxing Day",
+    "titleUk": "Правила й обов'язки: must, have to, mustn't, don't have to, should, allowed to",
+    "date": "2026-12-21",
+    "time": "17:30",
+    "level": "A2+ → B1",
+    "duration": "60 min",
+    "file": "lessons/lesson-25.html",
+    "summary": "Ten word cards and a tenses-on-the-pitch check, a reading about Boxing Day in England (football, leftovers and sales), rules and obligations — mustn't vs don't have to, choosing the right modal, had to / will have to — an interactive story about a Boxing Day trip to Stamford Bridge with four endings, and a speaking game about house rules.",
+    "topics": [
+      "Word cards",
+      "Reading: what is Boxing Day?",
+      "must · have to · mustn't · don't have to",
+      "should · allowed to",
+      "had to · will have to",
+      "Story: Boxing Day at the Bridge",
+      "Speaking: rules talk"
+    ],
+    "vocabCount": 20
   }
 ]
