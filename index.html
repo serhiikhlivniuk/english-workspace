@@ -11,47 +11,63 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%236C4CF1'/><text x='50' y='68' font-size='52' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'>EN</text></svg>">
 <title>English Workspace · English Workspace</title>
 <style>
-  /* compact class strip */
-  .meet-strip{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 18px;border-radius:var(--r);
+  /* class strip */
+  .meet-strip{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 18px;border-radius:var(--r);
     background:linear-gradient(120deg,#6C4CF1,#FF4D8D);color:#fff;box-shadow:var(--shadow)}
   .meet-strip .ms-ico{font-size:22px}
   .meet-strip .ms-txt{flex:1;min-width:200px}
   .meet-strip .ms-txt b{font-family:var(--display);font-size:17px;display:block}
   .meet-strip .ms-txt span{font-size:13.5px;opacity:.9}
   .meet-strip .btn{background:#fff;color:#3A1E9E;padding:8px 16px;font-size:14px}
-  /* practice */
-  .practice{margin-top:22px}
-  .p-modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:16px}
-  .p-mode{display:flex;flex-direction:column;gap:4px;text-align:left;padding:14px 16px;border-radius:var(--r);
-    border:1.5px solid var(--line);background:var(--surface-2);color:var(--ink);font:inherit;cursor:pointer}
-  .p-mode:hover{border-color:var(--accent)}
-  .p-mode[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
-  .p-mode .e{font-size:24px} .p-mode b{font-family:var(--display);font-size:16px} .p-mode small{color:var(--ink-soft);font-size:13px;line-height:1.35}
-  .p-stage:empty{display:none}
-  .p-stage{border-top:1px solid var(--line);padding-top:16px}
-  .quiz-q{font-family:var(--display);font-size:22px;margin:4px 0 14px}
+
+  /* streak */
+  .streak{margin-top:18px;border-radius:var(--r-lg);padding:18px 20px;color:#1d1d1f;
+    background:linear-gradient(135deg,#FFF4E6,#FFE3E3 55%,#F3F0FF);box-shadow:var(--shadow)}
+  .st-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .st-fire{display:flex;align-items:center;gap:10px}
+  .st-fire .fl{font-size:44px;line-height:1;filter:grayscale(1);opacity:.45;transition:.3s}
+  .st-fire.on .fl{filter:none;opacity:1;animation:flick 1.6s ease-in-out infinite}
+  @keyframes flick{0%,100%{transform:scale(1)}50%{transform:scale(1.08) rotate(-3deg)}}
+  .st-fire .n{font-family:var(--display);font-size:40px;font-weight:700;line-height:1}
+  .st-fire .l{font-size:13px;color:#495057}
+  .st-today{flex:1;min-width:220px}
+  .st-today b{font-size:15px}
+  .st-bar{height:12px;border-radius:99px;background:rgba(0,0,0,.08);overflow:hidden;margin:6px 0 4px}
+  .st-bar i{display:block;height:100%;background:linear-gradient(90deg,#F59F00,#E8590C);transition:width .4s}
+  .st-today small{color:#495057;font-size:13px}
+  .st-best{font-size:13px;color:#495057;text-align:right}
+  .st-best b{font-family:var(--display);font-size:20px;color:#1d1d1f;display:block}
+  .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .bdg{display:flex;flex-direction:column;align-items:center;min-width:74px;padding:8px 8px 6px;border-radius:14px;background:rgba(255,255,255,.7);font-size:12px;color:#495057;text-align:center}
+  .bdg .i{font-size:24px;filter:grayscale(1);opacity:.4}
+  .bdg.got{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08);color:#1d1d1f} .bdg.got .i{filter:none;opacity:1}
+  .bdg b{font-size:12.5px}
+  .st-next{margin:12px 0 0;font-size:14px}
+  .st-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:#1d1d1f;color:#fff;padding:12px 18px;border-radius:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .35s;z-index:200;max-width:90vw;text-align:center}
+  .st-toast.show{transform:translateX(-50%) translateY(0)}
+
+  /* tabs + practice */
+  .practice{margin-top:18px;border:0;background:linear-gradient(135deg,color-mix(in srgb,var(--violet) 12%,var(--surface)),color-mix(in srgb,var(--cyan) 12%,var(--surface)));box-shadow:var(--shadow)}
+  .tabs2{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .tab2{font:inherit;font-weight:700;font-size:15px;padding:9px 16px;border-radius:99px;border:0;cursor:pointer;background:rgba(255,255,255,.65);color:var(--ink)}
+  .tab2[aria-selected="true"]{background:var(--accent);color:var(--on-accent)}
+  .modes{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+  .mode{font:inherit;font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:99px;cursor:pointer;border:1.5px solid var(--c);background:color-mix(in srgb,var(--c) 12%,var(--surface));color:var(--ink)}
+  .mode[aria-pressed="true"]{background:var(--c);color:#fff}
+  .mode[data-mode="quiz"]{--c:#E64980} .mode[data-mode="latest"]{--c:#F59F00} .mode[data-mode="grammar"]{--c:#12B886} .mode[data-mode="flash"]{--c:#7C5CFF}
+  .p-stage{background:var(--surface);border-radius:var(--r);padding:16px}
+  .quiz-q{font-family:var(--display);font-size:24px;margin:4px 0 14px}
   .why{font-size:14px;color:var(--ink-soft);margin:8px 0 0;min-height:1.2em}
-  .new-words{margin-top:22px}
-  .new-words .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .qtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:var(--mono);font-size:12.5px;color:var(--ink-soft)}
+  .nw-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
   .word-card .pos{font-family:var(--mono);font-size:11px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em}
-  .hw-list{margin:10px 0 16px;padding-left:20px} .hw-list li{margin:6px 0;line-height:1.45}
-  .sections-sm .card{padding:14px 16px} .sections-sm h3{font-size:16px}
-  /* ---- colour ---- */
-  .practice{border:0;background:linear-gradient(135deg,color-mix(in srgb,var(--violet) 12%,var(--surface)),color-mix(in srgb,var(--cyan) 12%,var(--surface)));box-shadow:var(--shadow)}
-  .practice .section-head h2::before{content:"🎮 "}
-  .p-mode{border-width:0;border-top:5px solid var(--c);background:color-mix(in srgb,var(--c) 14%,var(--surface))}
-  .p-mode:hover,.p-mode[aria-pressed="true"]{background:color-mix(in srgb,var(--c) 26%,var(--surface));border-color:var(--c)}
-  .p-mode[aria-pressed="true"]{box-shadow:0 0 0 2px var(--c)}
-  .p-mode[data-mode="latest"]{--c:#F59F00} .p-mode[data-mode="quiz"]{--c:#E64980} .p-mode[data-mode="flash"]{--c:#7C5CFF} .p-mode[data-mode="grammar"]{--c:#12B886}
-  .p-stage{background:var(--surface);border-radius:var(--r);padding:16px;border-top:0}
-  .new-words .section-head h2::before{content:"⭐ "}
-  .new-words .word-card{border-left:6px solid var(--c)}
-  .new-words .word-card:nth-child(5n+1){--c:#F59F00} .new-words .word-card:nth-child(5n+2){--c:#E64980} .new-words .word-card:nth-child(5n+3){--c:#7C5CFF}
-  .new-words .word-card:nth-child(5n+4){--c:#12B886} .new-words .word-card:nth-child(5n+5){--c:#228BE6}
-  .new-words .word-card .w{color:var(--c)}
-  #hw-card{background:color-mix(in srgb,var(--pink) 10%,var(--surface));border:0;border-top:6px solid var(--pink)}
+  .nw-grid .word-card{border-left:6px solid var(--c)} .nw-grid .word-card .w{color:var(--c)}
+  .nw-grid .word-card:nth-child(5n+1){--c:#F59F00} .nw-grid .word-card:nth-child(5n+2){--c:#E64980} .nw-grid .word-card:nth-child(5n+3){--c:#7C5CFF}
+  .nw-grid .word-card:nth-child(5n+4){--c:#12B886} .nw-grid .word-card:nth-child(5n+5){--c:#228BE6}
+
   #lesson-card{background:color-mix(in srgb,var(--violet) 10%,var(--surface));border:0;border-top:6px solid var(--violet)}
-  .sections-sm .card{border:0;background:color-mix(in srgb,var(--c) 13%,var(--surface));border-bottom:4px solid var(--c);transition:transform .15s}
+  .sections-sm .card{padding:14px 16px;border:0;background:color-mix(in srgb,var(--c) 13%,var(--surface));border-bottom:4px solid var(--c);transition:transform .15s}
+  .sections-sm h3{font-size:16px}
   .sections-sm .card:hover{transform:translateY(-2px)}
   .sections-sm .card:nth-child(1){--c:#7C5CFF} .sections-sm .card:nth-child(2){--c:#F59F00} .sections-sm .card:nth-child(3){--c:#12B886}
   .sections-sm .card:nth-child(4){--c:#E64980} .sections-sm .card:nth-child(5){--c:#228BE6} .sections-sm .card:nth-child(6){--c:#FA5252}
@@ -59,36 +75,34 @@
 </head>
 <body>
 <main class="wrap">
-  <div class="page-head">
-    <p class="eyebrow">Your space for English</p>
-    <h1>Everything you need, in one place</h1>
-    <p class="lede">Lessons, words, grammar, homework and the link to our class. Open it any time — nothing here disappears.</p>
-  </div>
-
   <div class="meet-strip" id="meet">
     <span class="ms-ico">🎥</span>
     <div class="ms-txt"><b id="next-line">Next lesson…</b><span id="meet-rows"></span></div>
     <a class="btn" id="meet-link" href="#" target="_blank" rel="noopener">▶ Join on Google Meet</a>
   </div>
 
+  <section class="streak" id="streak"></section>
+
   <section class="card practice" id="practice">
-    <div class="section-head"><h2>Practise</h2><span class="muted" id="p-note"></span></div>
-    <div class="p-modes">
-      <button type="button" class="p-mode" data-mode="latest"><span class="e">⭐</span><b>New words quiz</b><small id="latest-sub">Words from the latest lesson</small></button>
-      <button type="button" class="p-mode" data-mode="quiz"><span class="e">🎯</span><b>Word quiz</b><small>10 words from all lessons. 3 right answers → the word is learnt.</small></button>
-      <button type="button" class="p-mode" data-mode="flash"><span class="e">🃏</span><b>Flashcards</b><small>Tap a card to see the meaning.</small></button>
-      <button type="button" class="p-mode" data-mode="grammar"><span class="e">🧩</span><b>Grammar quiz</b><small>10 questions on the topics we've learnt.</small></button>
+    <div class="tabs2" role="tablist">
+      <button type="button" class="tab2" role="tab" data-tab="quiz" aria-selected="true">🎯 Quiz</button>
+      <button type="button" class="tab2" role="tab" data-tab="new" aria-selected="false" id="tab-new">⭐ New words</button>
     </div>
-    <div class="p-stage" id="stage"></div>
+    <div id="pane-quiz">
+      <div class="modes">
+        <button type="button" class="mode" data-mode="quiz">🎯 All words</button>
+        <button type="button" class="mode" data-mode="latest" id="mode-latest">⭐ Last lesson</button>
+        <button type="button" class="mode" data-mode="grammar">🧩 Grammar</button>
+        <button type="button" class="mode" data-mode="flash">🃏 Flashcards</button>
+      </div>
+      <div class="p-stage" id="stage"></div>
+    </div>
+    <div id="pane-new" hidden>
+      <div class="nw-grid" id="new-words"></div>
+    </div>
   </section>
 
-  <section class="new-words">
-    <div class="section-head"><h2 id="nw-title">New words</h2><a class="muted" href="vocabulary.html">All words →</a></div>
-    <div class="grid" id="new-words"></div>
-  </section>
-
-  <section class="section grid g2">
-    <div class="card" id="hw-card"></div>
+  <section class="section">
     <div class="card" id="lesson-card"></div>
   </section>
 
@@ -97,13 +111,14 @@
     <div class="grid g3" id="sections"></div>
   </section>
 </main>
+<div class="st-toast" id="toast"></div>
 <script src="assets/store.js?v=7"></script>
 <script src="assets/app.js?v=7"></script>
 <script src="assets/wordgrab.js?v=7"></script>
 <script>
 (async () => {
-  const [cfg, lessons, vocab, hw, grammar] = await Promise.all([
-    EW.config(), EW.data('lessons'), EW.data('vocabulary'), EW.data('homework'), EW.data('grammar')
+  const [cfg, lessons, vocab, grammar] = await Promise.all([
+    EW.config(), EW.data('lessons'), EW.data('vocabulary'), EW.data('grammar')
   ]);
   await EW.hydrate();
   const $ = s => document.querySelector(s);
@@ -115,36 +130,77 @@
   const nxt = EW.nextLesson(cfg.meet);
   $('#next-line').textContent = nxt ? `Next lesson: ${nxt.slot.day}, ${nxt.slot.time} — ${EW.humanUntil(nxt.date)}` : 'Our lessons';
 
-  /* ---------- latest lesson + its words ---------- */
-  const sorted = [...lessons].sort((a, b) => b.number - a.number);
-  const last = sorted[0];
+  /* ---------- streak ---------- */
+  const GOAL = 5;
+  const BADGES = [
+    { d: 3, i: '🥉', t: '3 days' }, { d: 7, i: '🥈', t: '7 days', r: 'You choose the topic of a lesson' },
+    { d: 14, i: '🥇', t: '14 days', r: 'A game lesson' }, { d: 30, i: '🏆', t: '30 days', r: 'One homework off' },
+    { d: 50, i: '💎', t: '50 days' }, { d: 100, i: '👑', t: '100 days', r: 'A surprise from your teacher' }
+  ];
+  const ymd = d => { const z = n => String(n).padStart(2, '0'); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; };
+  const today = ymd(new Date()), yest = ymd(new Date(Date.now() - 864e5));
+  let st = EW.get('streak', null) || { cur: 0, best: 0, last: '', total: 0, day: '', n: 0 };
+  if (st.day !== today) { st.day = today; st.n = 0; }
+  const alive = () => (st.last === today || st.last === yest) ? st.cur : 0;
+  function toast(msg) { const t = $('#toast'); t.innerHTML = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3500); }
+  function drawStreak() {
+    const cur = alive(), done = st.last === today, pct = Math.min(100, st.n / GOAL * 100);
+    const next = BADGES.find(b => b.d > cur && b.r);
+    $('#streak').innerHTML = `<div class="st-row">
+        <div class="st-fire${done ? ' on' : ''}"><span class="fl">🔥</span><div><div class="n">${cur}</div><div class="l">${cur === 1 ? 'day' : 'days'} in a row</div></div></div>
+        <div class="st-today"><b>${done ? '✅ Today is done — see you tomorrow!' : `Today: ${Math.min(st.n, GOAL)} / ${GOAL} correct answers`}</b>
+          <div class="st-bar"><i style="width:${pct}%"></i></div>
+          <small>${done ? 'Keep the fire burning: come back tomorrow.' : `${GOAL} correct answers in any quiz below = +1 day 🔥`}</small></div>
+        <div class="st-best">Best streak<b>${Math.max(st.best, cur)}</b>${st.total} days in total</div></div>
+      <div class="badges">${BADGES.map(b => `<div class="bdg${st.best >= b.d ? ' got' : ''}" title="${b.r ? esc(b.r) : ''}"><span class="i">${b.i}</span><b>${b.t}</b>${b.r ? '🎁' : ''}</div>`).join('')}</div>
+      ${next ? `<p class="st-next">🎁 Next reward at <b>${next.d} days</b>: ${esc(next.r)} — ${next.d - cur} to go!</p>` : ''}`;
+  }
+  function correct() {
+    st.n++;
+    if (st.n === GOAL && st.last !== today) {
+      st.cur = (st.last === yest) ? st.cur + 1 : 1;
+      st.last = today; st.total++;
+      const was = st.best; st.best = Math.max(st.best, st.cur);
+      const b = BADGES.find(x => x.d === st.cur && st.cur > was);
+      toast(b ? `${b.i} New badge: ${b.t}!${b.r ? ' 🎁 ' + esc(b.r) : ''}` : `🔥 Day ${st.cur}! Streak saved for today.`);
+      EW.push('quiz', { area: 'daily streak', score: st.cur, total: st.cur });
+    }
+    EW.set('streak', st); drawStreak();
+  }
+  drawStreak();
+
+  /* ---------- latest lesson ---------- */
+  const last = [...lessons].sort((a, b) => b.number - a.number)[0];
   const lastWords = vocab.filter(v => v.lesson === last.id);
-  $('#latest-sub').textContent = `Lesson ${last.number}: ${lastWords.length} words`;
-  $('#nw-title').textContent = `New words · Lesson ${last.number}`;
+  $('#tab-new').textContent = `⭐ New words · Lesson ${last.number}`;
   $('#new-words').innerHTML = lastWords.map(v => `<div class="word-card">
       <div class="pos">${esc(v.pos)}</div><div class="w">${esc(v.word)}</div>
       <div class="tr">${esc(v.def)}</div>${uk(v.uk)}<div class="ex">${esc(v.example)}</div></div>`).join('');
 
-  /* ---------- practice ---------- */
+  /* ---------- tabs ---------- */
+  document.querySelectorAll('.tab2').forEach(t => t.onclick = () => {
+    document.querySelectorAll('.tab2').forEach(x => x.setAttribute('aria-selected', String(x === t)));
+    $('#pane-quiz').hidden = t.dataset.tab !== 'quiz';
+    $('#pane-new').hidden = t.dataset.tab !== 'new';
+  });
+
+  /* ---------- quizzes ---------- */
   const MASTER = 3;
   let known = EW.get('vocab:known', []);
   let hits = EW.get('vocab:hits', {});
   const hitsOf = w => hits[w] || 0;
   const stage = $('#stage');
-  const modes = document.querySelectorAll('.p-mode');
-  const press = m => modes.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === m)));
   const endBox = (score, total, extra, again) => {
     stage.innerHTML = `<div style="text-align:center;padding:12px">
       <div class="stat" style="display:inline-block;min-width:200px"><div class="n">${score}/${total}</div><div class="l">correct answers</div></div>
       ${extra || ''}
       <p class="muted" style="margin-top:12px">${score === total ? 'Perfect! 🔥' : score >= total * 0.7 ? 'Good — almost there 💪' : 'Worth another try!'}</p>
-      <button class="btn btn-accent btn-sm" id="again">Try again</button></div>`;
+      <button class="btn btn-accent btn-sm" id="again">Play again</button></div>`;
     $('#again').onclick = again;
   };
-
   function wordQuiz(deck, area) {
     let i = 0, score = 0; const learnt = [];
-    if (!deck.length) { stage.innerHTML = '<p style="text-align:center;padding:16px">🏆 All these words are learnt! Open <a href="vocabulary.html">Vocabulary</a> to train them again.</p>'; return; }
+    if (!deck.length) { stage.innerHTML = '<p style="text-align:center;padding:16px">🏆 All these words are learnt! Try another quiz.</p>'; return; }
     const draw = () => {
       if (i >= deck.length) {
         EW.push('quiz', { area, score, total: deck.length });
@@ -152,15 +208,15 @@
       }
       const v = deck[i];
       const opts = shuffle([v.def, ...shuffle(vocab.filter(x => x.word !== v.word)).slice(0, 3).map(x => x.def)]);
-      stage.innerHTML = `<p class="muted mono" style="margin:0">Question ${i + 1} of ${deck.length} · score ${score} · this word: ${'●'.repeat(Math.min(hitsOf(v.word), MASTER))}${'○'.repeat(Math.max(0, MASTER - hitsOf(v.word)))}</p>
+      stage.innerHTML = `<div class="qtop"><span>Question ${i + 1} of ${deck.length} · score ${score}</span><span>this word: ${'●'.repeat(Math.min(hitsOf(v.word), MASTER))}${'○'.repeat(Math.max(0, MASTER - hitsOf(v.word)))}</span></div>
         <p class="quiz-q">${esc(v.word)}</p>
         <div class="opts">${opts.map(o => `<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
       stage.querySelector('.opts').onclick = e => {
-        const b = e.target.closest('.opt'); if (!b) return;
+        const b = e.target.closest('.opt'); if (!b || b.disabled) return;
         if (b.dataset.o === v.def) {
           score++; hits[v.word] = hitsOf(v.word) + 1;
           if (hits[v.word] >= MASTER && !known.includes(v.word)) { known = [...known, v.word]; EW.set('vocab:known', known); learnt.push(v.word); }
-          EW.set('vocab:hits', hits);
+          EW.set('vocab:hits', hits); correct();
         }
         stage.querySelectorAll('.opt').forEach(x => { x.disabled = true;
           if (x.dataset.o === v.def) x.classList.add('correct'); else if (x === b) x.classList.add('wrong'); });
@@ -169,7 +225,6 @@
     };
     draw();
   }
-
   function flashcards() {
     const deck = shuffle(vocab.filter(v => !known.includes(v.word))); let i = 0;
     if (!deck.length) { stage.innerHTML = '<p style="text-align:center;padding:16px">🏆 Every word is learnt!</p>'; return; }
@@ -180,27 +235,26 @@
           <div class="flash-face flash-back"><div><div class="big" style="font-size:clamp(18px,4vw,24px)">${esc(v.def)}</div>
             <div class="sm">${esc(v.example)}</div><div class="sm uk-tr" style="opacity:1;font-weight:700">${esc(v.uk)}</div></div></div></div></div>
         <div class="toolbar" style="justify-content:center;margin:16px 0 0">
-          <button class="btn btn-accent btn-sm" id="f-next">next →</button><span class="muted">${(i % deck.length) + 1} / ${deck.length}</span></div>`;
+          <button class="btn btn-accent btn-sm" id="f-next">next →</button><span class="muted">${(i % deck.length) + 1} / ${deck.length} · flashcards don't count for the streak</span></div>`;
       const fc = $('#fc'); fc.onclick = () => fc.classList.toggle('flipped');
       $('#f-next').onclick = () => { i++; draw(); };
     };
     draw();
   }
-
   function grammarQuiz() {
     const pool = grammar.flatMap(g => (g.practice || g.quiz || []).map(q => ({ ...q, topic: g.title })));
     const deck = shuffle(pool).slice(0, 10); let i = 0, score = 0;
     const draw = () => {
       if (i >= deck.length) { EW.push('quiz', { area: 'Home · grammar quiz', score, total: deck.length }); return endBox(score, deck.length, '', grammarQuiz); }
       const q = deck[i], right = q.options[q.answer];
-      stage.innerHTML = `<p class="muted mono" style="margin:0">Question ${i + 1} of ${deck.length} · score ${score} · ${esc(q.topic)}</p>
+      stage.innerHTML = `<div class="qtop"><span>Question ${i + 1} of ${deck.length} · score ${score}</span><span>${esc(q.topic)}</span></div>
         <p class="quiz-q">${esc(q.q)}</p>
         <div class="opts">${shuffle(q.options).map(o => `<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>
         <p class="why" id="why"></p>
         <button class="btn btn-accent btn-sm" id="g-next" hidden>Next →</button>`;
       stage.querySelector('.opts').onclick = e => {
         const b = e.target.closest('.opt'); if (!b || b.disabled) return;
-        const ok = b.dataset.o === right; if (ok) score++;
+        const ok = b.dataset.o === right; if (ok) { score++; correct(); }
         stage.querySelectorAll('.opt').forEach(x => { x.disabled = true;
           if (x.dataset.o === right) x.classList.add('correct'); else if (x === b) x.classList.add('wrong'); });
         $('#why').textContent = (ok ? '✓ ' : '✗ ') + (q.why || `Answer: ${right}`);
@@ -209,25 +263,19 @@
     };
     draw();
   }
-
   let curMode = null;
   function start(m) {
-    curMode = m; press(m);
+    curMode = m;
+    document.querySelectorAll('.mode').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === m)));
     if (m === 'latest') wordQuiz(shuffle(lastWords), `Home · Lesson ${last.number} words`);
     else if (m === 'quiz') wordQuiz(shuffle(vocab.filter(v => !known.includes(v.word))).slice(0, 10), 'vocabulary');
     else if (m === 'flash') flashcards();
     else if (m === 'grammar') grammarQuiz();
   }
-  modes.forEach(b => b.onclick = () => start(b.dataset.mode));
+  document.querySelectorAll('.mode').forEach(b => b.onclick = () => start(b.dataset.mode));
+  start('quiz');
 
-  /* ---------- homework + latest lesson ---------- */
-  const cur = hw[0];
-  $('#hw-card').innerHTML = `
-    <span class="tag t-pink">Homework</span>
-    <h2 style="margin-top:12px">${esc(cur.title)}</h2>
-    <p class="muted" style="margin:0">Due ${fmtDate(cur.due)}</p>
-    <ul class="hw-list">${cur.items.map(i => `<li>${esc(i.text)}</li>`).join('')}</ul>
-    <a class="btn btn-accent btn-sm" href="homework.html">Open homework</a>`;
+  /* ---------- latest lesson card ---------- */
   $('#lesson-card').innerHTML = `
     <span class="tag t-violet">Latest lesson</span>
     <h2 style="margin-top:12px">Lesson ${last.number} — ${esc(last.title)}</h2>
