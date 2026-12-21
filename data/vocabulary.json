@@ -4218,5 +4218,93 @@
     "tags": [
       "boxing day"
     ]
+  },
+  {
+    "word": "tradition",
+    "pos": "noun",
+    "def": "something people have done in the same way for a long time",
+    "uk": "традиція",
+    "example": "Eating twelve grapes is a Spanish tradition.",
+    "lesson": "lesson-26",
+    "tags": [
+      "traditions"
+    ]
+  },
+  {
+    "word": "carol",
+    "pos": "noun",
+    "def": "a Christmas song",
+    "uk": "колядка",
+    "example": "Children go from house to house singing carols.",
+    "lesson": "lesson-26",
+    "tags": [
+      "traditions"
+    ]
+  },
+  {
+    "word": "chime",
+    "pos": "noun / verb",
+    "def": "the sound of a bell or clock; to ring",
+    "uk": "бій (годинника); дзвонити",
+    "example": "One grape at each chime of the clock.",
+    "lesson": "lesson-26",
+    "tags": [
+      "traditions"
+    ]
+  },
+  {
+    "word": "windowsill",
+    "pos": "noun",
+    "def": "the flat part at the bottom of a window",
+    "uk": "підвіконня",
+    "example": "Children leave a shoe on the windowsill.",
+    "lesson": "lesson-26",
+    "tags": [
+      "traditions"
+    ]
+  },
+  {
+    "word": "naughty",
+    "pos": "adjective",
+    "def": "badly behaved (about children)",
+    "uk": "неслухняний",
+    "example": "The Yule Lads are funny and naughty.",
+    "lesson": "lesson-26",
+    "tags": [
+      "traditions"
+    ]
+  },
+  {
+    "word": "stocking",
+    "pos": "noun",
+    "def": "a big sock that children hang up for presents",
+    "uk": "панчоха (для подарунків)",
+    "example": "La Befana fills children's stockings with sweets.",
+    "lesson": "lesson-26",
+    "tags": [
+      "traditions"
+    ]
+  },
+  {
+    "word": "behave",
+    "pos": "verb",
+    "def": "to act in a good or bad way",
+    "uk": "поводитися",
+    "example": "Children who behaved badly get coal.",
+    "lesson": "lesson-26",
+    "tags": [
+      "traditions"
+    ]
+  },
+  {
+    "word": "used to",
+    "pos": "phrase",
+    "def": "something that happened regularly in the past but not now",
+    "uk": "раніше (робив), бувало",
+    "example": "I used to believe in Santa.",
+    "lesson": "lesson-26",
+    "tags": [
+      "traditions"
+    ]
   }
 ]

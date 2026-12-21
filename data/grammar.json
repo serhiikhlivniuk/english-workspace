@@ -6471,7 +6471,8 @@
     "summary": "must / have to = necessary · mustn't = forbidden · don't have to = not necessary · should = advice.",
     "lessons": [
       "lesson-14",
-      "lesson-25"
+      "lesson-25",
+      "lesson-26"
     ],
     "rules": [
       {
@@ -7719,6 +7720,150 @@
         ],
         "answer": 0,
         "why": "-ing as a subject."
+      }
+    ]
+  },
+  {
+    "id": "used-to-would",
+    "group": "Tenses",
+    "title": "used to · would",
+    "uk": "Минулі звички: used to і would",
+    "level": "B1",
+    "summary": "used to + verb for past habits and states that are not true now (didn't use to, Did you use to…?); would + verb for repeated past actions, not states; Past Simple for one time.",
+    "lessons": [
+      "lesson-26"
+    ],
+    "rules": [
+      {
+        "name": "used to",
+        "form": "used to + V · didn't use to · Did … use to?",
+        "when": "Past habits and states.",
+        "examples": [
+          {
+            "en": "I used to believe in Santa.",
+            "uk": "Раніше я вірив у Санту."
+          }
+        ]
+      },
+      {
+        "name": "would",
+        "form": "would + V",
+        "when": "Repeated actions in memories and stories — not states.",
+        "examples": [
+          {
+            "en": "Every Christmas, Grandma would bake a cake.",
+            "uk": "Щороку на Різдво бабуся пекла торт."
+          }
+        ]
+      },
+      {
+        "name": "Past Simple",
+        "form": "V2",
+        "when": "One time or a fixed number of times.",
+        "examples": [
+          {
+            "en": "Last year I got a bike.",
+            "uk": "Минулого року я отримав велосипед."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Did you used to…?",
+        "right": "Did you use to…?",
+        "note": "no d after did"
+      },
+      {
+        "wrong": "I would have a dog.",
+        "right": "I used to have a dog.",
+        "note": "states → used to"
+      },
+      {
+        "wrong": "I use to play.",
+        "right": "I used to play.",
+        "note": "positive → used"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "When I was five, I ___ believe in Santa.",
+        "options": [
+          "used to",
+          "would",
+          "use to"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Did you ___ sing carols?",
+        "options": [
+          "use to",
+          "used to",
+          "would"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Every Christmas, Grandma ___ bake a cake.",
+        "options": [
+          "would",
+          "was",
+          "has"
+        ],
+        "answer": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "When I was five, I ___ believe in Santa.",
+        "options": [
+          "used to",
+          "would",
+          "use to"
+        ],
+        "answer": 0,
+        "why": "A state in the past → used to."
+      },
+      {
+        "q": "Did you ___ sing carols?",
+        "options": [
+          "use to",
+          "used to",
+          "would"
+        ],
+        "answer": 0,
+        "why": "After did → use to."
+      },
+      {
+        "q": "Every Christmas, Grandma ___ bake a cake.",
+        "options": [
+          "would",
+          "was",
+          "has"
+        ],
+        "answer": 0,
+        "why": "A repeated action → would (or used to)."
+      },
+      {
+        "q": "I ___ like fish, but now I do.",
+        "options": [
+          "didn't use to",
+          "didn't used to",
+          "wouldn't"
+        ],
+        "answer": 0,
+        "why": "Negative → didn't use to."
+      },
+      {
+        "q": "Last year I ___ a bike for Christmas.",
+        "options": [
+          "got",
+          "used to get",
+          "would get"
+        ],
+        "answer": 0,
+        "why": "One time → Past Simple."
       }
     ]
   }

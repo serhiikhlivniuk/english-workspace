@@ -36,6 +36,25 @@
   .word-card .pos{font-family:var(--mono);font-size:11px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em}
   .hw-list{margin:10px 0 16px;padding-left:20px} .hw-list li{margin:6px 0;line-height:1.45}
   .sections-sm .card{padding:14px 16px} .sections-sm h3{font-size:16px}
+  /* ---- colour ---- */
+  .practice{border:0;background:linear-gradient(135deg,color-mix(in srgb,var(--violet) 12%,var(--surface)),color-mix(in srgb,var(--cyan) 12%,var(--surface)));box-shadow:var(--shadow)}
+  .practice .section-head h2::before{content:"🎮 "}
+  .p-mode{border-width:0;border-top:5px solid var(--c);background:color-mix(in srgb,var(--c) 14%,var(--surface))}
+  .p-mode:hover,.p-mode[aria-pressed="true"]{background:color-mix(in srgb,var(--c) 26%,var(--surface));border-color:var(--c)}
+  .p-mode[aria-pressed="true"]{box-shadow:0 0 0 2px var(--c)}
+  .p-mode[data-mode="latest"]{--c:#F59F00} .p-mode[data-mode="quiz"]{--c:#E64980} .p-mode[data-mode="flash"]{--c:#7C5CFF} .p-mode[data-mode="grammar"]{--c:#12B886}
+  .p-stage{background:var(--surface);border-radius:var(--r);padding:16px;border-top:0}
+  .new-words .section-head h2::before{content:"⭐ "}
+  .new-words .word-card{border-left:6px solid var(--c)}
+  .new-words .word-card:nth-child(5n+1){--c:#F59F00} .new-words .word-card:nth-child(5n+2){--c:#E64980} .new-words .word-card:nth-child(5n+3){--c:#7C5CFF}
+  .new-words .word-card:nth-child(5n+4){--c:#12B886} .new-words .word-card:nth-child(5n+5){--c:#228BE6}
+  .new-words .word-card .w{color:var(--c)}
+  #hw-card{background:color-mix(in srgb,var(--pink) 10%,var(--surface));border:0;border-top:6px solid var(--pink)}
+  #lesson-card{background:color-mix(in srgb,var(--violet) 10%,var(--surface));border:0;border-top:6px solid var(--violet)}
+  .sections-sm .card{border:0;background:color-mix(in srgb,var(--c) 13%,var(--surface));border-bottom:4px solid var(--c);transition:transform .15s}
+  .sections-sm .card:hover{transform:translateY(-2px)}
+  .sections-sm .card:nth-child(1){--c:#7C5CFF} .sections-sm .card:nth-child(2){--c:#F59F00} .sections-sm .card:nth-child(3){--c:#12B886}
+  .sections-sm .card:nth-child(4){--c:#E64980} .sections-sm .card:nth-child(5){--c:#228BE6} .sections-sm .card:nth-child(6){--c:#FA5252}
 </style>
 </head>
 <body>

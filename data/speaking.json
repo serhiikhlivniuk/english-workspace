@@ -1,5 +1,41 @@
 [
   {
+    "id": "sp-26",
+    "lesson": "lesson-26",
+    "title": "Holiday memories",
+    "minutes": 15,
+    "level": "A2+ → B1",
+    "goal": "Talk about how you used to celebrate as a child and compare traditions in different countries.",
+    "grammar": [
+      "used-to-would"
+    ],
+    "warmup": [
+      "Which tradition from the text would you like to try?",
+      "Which one is the strangest?",
+      "Is New Year or Christmas more important in your family?"
+    ],
+    "main": {
+      "task": "Draw a card and talk for 45 seconds using used to or would at least twice, then ask the teacher.",
+      "howto": "When I was little, I used to… · Every New Year, we would… · I didn't use to…, but now…",
+      "prompts": [
+        "What did you use to do on New Year's Eve when you were little?",
+        "How did your grandparents use to celebrate New Year?",
+        "Explain a Ukrainian Christmas tradition to a tourist."
+      ]
+    },
+    "phrases": [
+      "When I was little, I used to…",
+      "Every year, we would…",
+      "I didn't use to…, but now I…",
+      "Things have changed —"
+    ],
+    "followup": [
+      "Which tradition would you bring to Ukraine?",
+      "What will you do this New Year that you didn't use to do?"
+    ],
+    "teacher": "Watch for 'did you used to' and 'would' with states (would have / would be). Correct after each card."
+  },
+  {
     "id": "sp-25",
     "lesson": "lesson-25",
     "title": "House rules",

@@ -497,5 +497,27 @@
       "Speaking: rules talk"
     ],
     "vocabCount": 20
+  },
+  {
+    "id": "lesson-26",
+    "number": 26,
+    "title": "Christmas Around the World",
+    "titleUk": "Різдво й Новий рік у різних країнах; used to / would",
+    "date": "2026-12-21",
+    "time": "17:30",
+    "level": "A2+ → B1",
+    "duration": "60 min",
+    "file": "lessons/lesson-26.html",
+    "summary": "Ten word cards and a quick check of must / have to, Christmas and New Year traditions in Ukraine, Japan, Spain, Iceland, Scotland and Italy with a ten-question quiz, used to and would for past habits (used to or would, use or used, then and now), and a speaking game about holiday memories.",
+    "topics": [
+      "Word cards",
+      "Review: must · have to · should",
+      "Reading: six countries, six traditions",
+      "Quiz: around the world in 10 questions",
+      "used to · didn't use to · Did you use to…?",
+      "would for repeated actions",
+      "Speaking: holiday memories"
+    ],
+    "vocabCount": 8
   }
 ]
