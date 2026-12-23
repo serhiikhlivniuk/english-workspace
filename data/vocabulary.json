@@ -4306,5 +4306,170 @@
     "tags": [
       "traditions"
     ]
+  },
+  {
+    "word": "fame",
+    "pos": "noun",
+    "def": "being known by a lot of people",
+    "uk": "слава, популярність",
+    "example": "He wanted fame and money.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "beggar",
+    "pos": "noun",
+    "def": "a person who asks people for money or food in the street (plural: beggars)",
+    "uk": "жебрак",
+    "example": "There were beggars outside the station.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "receive",
+    "pos": "verb",
+    "def": "to get something that someone gives or sends you",
+    "uk": "отримувати",
+    "example": "I received a letter from my cousin.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "inflated",
+    "pos": "adjective",
+    "def": "1) filled with air; 2) higher or bigger than it should be",
+    "uk": "надутий; завищений",
+    "example": "The prices at the stadium are inflated.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "ink",
+    "pos": "noun",
+    "def": "the coloured liquid in a pen or printer",
+    "uk": "чорнило",
+    "example": "My pen has run out of ink.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "squander",
+    "pos": "verb",
+    "def": "to waste money, time or a chance",
+    "uk": "марнувати, розтринькувати",
+    "example": "Don't squander your chance!",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "ponder",
+    "pos": "verb",
+    "def": "to think carefully about something (pondering — thinking)",
+    "uk": "обмірковувати, розмірковувати",
+    "example": "He sat pondering the question.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "payback",
+    "pos": "noun",
+    "def": "1) revenge; 2) the money you get back from an investment",
+    "uk": "розплата, помста; окупність",
+    "example": "This win is payback for last year's defeat.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "hay",
+    "pos": "noun",
+    "def": "dry grass used to feed animals",
+    "uk": "сіно",
+    "example": "The horses eat hay in winter.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "face facts",
+    "pos": "phrase",
+    "def": "to accept a difficult truth",
+    "uk": "дивитися правді в очі",
+    "example": "Let's face facts — we played badly.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "storage",
+    "pos": "noun",
+    "def": "a place or way of keeping things until you need them",
+    "uk": "зберігання; сховище",
+    "example": "My phone is full — no more storage.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "miracle",
+    "pos": "noun",
+    "def": "a very surprising and lucky event",
+    "uk": "диво",
+    "example": "It was a miracle that he scored from there.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "equal",
+    "pos": "adjective / verb",
+    "def": "the same in size, number or value; to be the same as",
+    "uk": "рівний; дорівнювати",
+    "example": "Two plus two equals four. — All people are equal.",
+    "lesson": "lesson-26",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "servant",
+    "pos": "noun",
+    "def": "a person who works in someone else's house, cleaning or cooking (plural: servants)",
+    "uk": "слуга",
+    "example": "Rich families gave their servants a Christmas box.",
+    "lesson": "lesson-25",
+    "tags": [
+      "my words"
+    ]
+  },
+  {
+    "word": "next to",
+    "pos": "preposition",
+    "def": "very close to, beside",
+    "uk": "поруч з, біля",
+    "example": "Next to him sits the pundit.",
+    "lesson": "lesson-24",
+    "tags": [
+      "my words"
+    ]
   }
 ]

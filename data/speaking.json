@@ -1,5 +1,47 @@
 [
   {
+    "id": "sp-27",
+    "lesson": "lesson-27",
+    "title": "Year in review",
+    "minutes": 20,
+    "level": "A2+ → B1",
+    "goal": "Talk about 2026 and plans for 2027 using as many grammar topics as possible.",
+    "grammar": [
+      "present-simple-vs-continuous",
+      "past-continuous",
+      "present-perfect-vs-past-simple",
+      "present-perfect-continuous",
+      "comparatives-superlatives",
+      "as-as"
+    ],
+    "warmup": [
+      "What was the best moment of your 2026?",
+      "What new skill have you learnt this year?",
+      "Which grammar topic was the hardest for you?"
+    ],
+    "main": {
+      "task": "Draw a card and talk for 60 seconds, using a different grammar topic in each answer. Then ask the teacher.",
+      "howto": "The best moment was… · I've learnt… · If I hadn't…, I wouldn't have… · Next year I'm going to…",
+      "prompts": [
+        "If you could repeat one day of 2026, which would it be?",
+        "What would you like to stop doing in 2027?",
+        "Make three New Year resolutions."
+      ]
+    },
+    "phrases": [
+      "The best moment of my year was…",
+      "I've learnt…",
+      "I used to…, but now…",
+      "Next year I'm going to…",
+      "I hope to…"
+    ],
+    "followup": [
+      "Explain your hardest grammar topic to me.",
+      "What will you remember most from our lessons?"
+    ],
+    "teacher": "Count the different grammar topics he uses in each answer — aim for two per card. Celebrate the year!"
+  },
+  {
     "id": "sp-26",
     "lesson": "lesson-26",
     "title": "Holiday memories",

@@ -519,5 +519,26 @@
       "Speaking: holiday memories"
     ],
     "vocabCount": 8
+  },
+  {
+    "id": "lesson-27",
+    "number": 27,
+    "title": "Countdown to 2027",
+    "titleUk": "Велике повторення граматики за рік",
+    "date": "2026-12-25",
+    "time": "17:00",
+    "level": "A2+ → B1",
+    "duration": "60 min",
+    "file": "lessons/lesson-27.html",
+    "summary": "The big review before New Year: ten word cards and a used to / would check, the countdown clock — twelve months, twelve grammar topics, three questions each — a mistake hunt with one sentence from every topic, a text about the year with mixed verb forms, and a year-in-review speaking game with plans for 2027.",
+    "topics": [
+      "Word cards",
+      "Review: used to · would",
+      "Countdown clock: 12 topics, 36 questions",
+      "One mistake, every topic",
+      "My year in English: mixed forms",
+      "Speaking: 2026 → 2027"
+    ],
+    "vocabCount": 0
   }
 ]

@@ -1,5 +1,35 @@
 [
   {
+    "id": "hw-27",
+    "lesson": "lesson-27",
+    "title": "Homework after Lesson 27",
+    "assigned": "2026-12-25",
+    "due": "2027-01-05",
+    "note": "The main task is Exercise 5 — Goodbye 2026, hello 2027!",
+    "items": [
+      {
+        "id": "hw-27-1",
+        "text": "Exercise 5: Goodbye 2026, hello 2027! — 80–120 words with at least six grammar topics.",
+        "type": "writing",
+        "auto": "lesson-27",
+        "only": [
+          "6"
+        ]
+      },
+      {
+        "id": "hw-27-2",
+        "text": "Lesson 27: finish the countdown clock and the other exercises.",
+        "type": "grammar",
+        "auto": "lesson-27"
+      },
+      {
+        "id": "hw-27-3",
+        "text": "Keep your streak: 5 correct answers in the Home page quiz every day of the holidays.",
+        "type": "vocab"
+      }
+    ]
+  },
+  {
     "id": "hw-26",
     "lesson": "lesson-26",
     "title": "Homework after Lesson 26",
